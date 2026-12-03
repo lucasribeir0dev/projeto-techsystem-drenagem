@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clínica de Drenagem Linfática</title>
+  <meta name="description" content="Descubra uma experiência de cuidado, bem-estar e atenção personalizada com nossos tratamentos de drenagem linfática.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="./css/index.css">
+  <link rel="shortcut icon" href="./imgs/favicon-32x32.png" type="image/x-icon">
+</head>
+<body>
+
+  <!-- SEÇÃO 1 — HEADER FIXO -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Clínica de Drenagem Linfática — Início">
+        <img class="brand-icon" src="./imgs/logo.png" alt="" width="44" height="44">
+        <span class="brand-text">
+          <span class="brand-title">Clínica de Drenagem Linfática</span>
+          <span class="brand-subtitle">Saúde, beleza e bem-estar</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+        <svg class="icon-open" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a class="nav-link is-active" href="./index.html" aria-current="page">Início</a></li>
+          <li><a class="nav-link" href="./servico.html">Serviços</a></li>
+          <li><a class="nav-link" href="pacotes.html">Pacotes</a></li>
+          <li><a class="nav-link" href="agendamento.html">Agendamento</a></li>
+          <li><a class="nav-link" href="contato.html">Contato</a></li>
+          <li>
+            <a class="nav-link nav-link-client" href="espaco-cliente.html">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+              Área do cliente
+            </a>
+          </li>
+          <li class="nav-cta-mobile"><a class="btn btn-primary" href="agendamento.html">Agendar sessão</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn-primary header-cta" href="agendamento.html">Agendar sessão</a>
+    </div>
+  </header>
+
+  <!-- BOTÃO FLUTUANTE DE WHATSAPP -->
+  <!-- Substitua o número no link pelo WhatsApp real da clínica -->
+  <a class="whatsapp-float" href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer" aria-label="Conversar pelo WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.2A8.5 8.5 0 1 1 20 11.5z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 .8c-1-.4-1.9-1.3-2.3-2.3l.8-1-1-2L9 8.5z"/></svg>
+  </a>
+
+  <main>
+
+    <!-- SEÇÃO 2 — HERO -->
+    <section class="hero-section" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1>Seu cuidado começa com um momento para você.</h1>
+          <p class="hero-text">Descubra uma experiência de cuidado, bem-estar e atenção personalizada com nossos tratamentos de drenagem linfática.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="agendamento.html">Agendar minha sessão</a>
+            <a class="btn btn-outline" href="servicos.html">Conhecer os serviços</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <div class="media-frame media-hero">
+            <img src="./imgs/quarto-de-massagem-7.jpg" alt="Ambiente claro e acolhedor" width="640" height="480">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 3 — NOSSOS TRATAMENTOS -->
+    <section class="treatments-section" id="tratamentos">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <h2>Nossos tratamentos</h2>
+            <p>Protocolos conduzidos com suavidade, conforto e atenção às necessidades de cada pessoa.</p>
+          </div>
+          <a class="link-arrow" href="servicos.html">Ver detalhes dos serviços →</a>
+        </div>
+
+        <div class="cards-grid cards-3">
+          <article class="treatment-card">
+            <div class="media-frame media-card">
+              <img src="./imgs/DRENAGEM-LINFATICA-CORPORAL-POS-OPERATORIO.jpg" alt="Drenagem Corporal" width="480" height="300" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Drenagem Corporal</h3>
+              <p class="card-meta">50 minutos • A partir de R$ 160,00</p>
+              <p>Manobras suaves e contínuas voltadas ao conforto corporal, suavização de inchaços e sensação de leveza e relaxamento profundo.</p>
+              <a class="btn btn-primary btn-block" href="servicos.html#drenagem-corporal">Conhecer serviço</a>
+            </div>
+          </article>
+
+          <article class="treatment-card">
+            <div class="media-frame media-card">
+              <img src="./imgs/DRENAGEM-FACIAL.jfif" alt="Drenagem Facial" width="480" height="300" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Drenagem Facial</h3>
+              <p class="card-meta">40 minutos • A partir de R$ 150,00</p>
+              <p>Toque delicado na face e região cervical para suavizar a expressão e proporcionar bem-estar imediato.</p>
+              <a class="btn btn-primary btn-block" href="servicos.html#drenagem-facial">Conhecer serviço</a>
+            </div>
+          </article>
+
+          <article class="treatment-card">
+            <div class="media-frame media-card">
+              <img src="./imgs/drenagem-linfatica-apos-processos-cirurgicos-.jpg" alt="Drenagem Pós-operatória" width="480" height="300" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Drenagem Pós-operatória</h3>
+              <p class="card-meta">50 minutos • Sob avaliação</p>
+              <p>Acompanhamento cuidadoso e individualizado no período de recuperação, mediante liberação médica.</p>
+              <a class="btn btn-primary btn-block" href="servicos.html#drenagem-pos-operatoria">Conhecer serviço</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 4 — SOBRE A CLÍNICA / DIFERENCIAIS -->
+    <section class="benefits-section" id="sobre">
+      <div class="container">
+        <div class="section-header section-header-center">
+          <h2>Um cuidado pensado para o seu bem-estar.</h2>
+          <p>Cada detalhe da clínica foi planejado para unir praticidade, conforto e segurança.</p>
+        </div>
+
+        <div class="cards-grid cards-4">
+          <article class="benefit-card">
+            <span class="icon-square" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.8 2.9-6 6.5-6 1.5 0 2.8.4 3.8 1"/><path d="M18 21s-4-2.5-4-5.3c0-1.5 1-2.5 2.2-2.5.8 0 1.4.4 1.8 1 .4-.6 1-1 1.8-1 1.2 0 2.2 1 2.2 2.5C22 18.5 18 21 18 21z"/></svg>
+            </span>
+            <h3>Atendimento personalizado</h3>
+            <p>Sessões adaptadas ao seu momento, histórico de saúde e objetivos de cuidado.</p>
+          </article>
+
+          <article class="benefit-card">
+            <span class="icon-square" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11V8a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v3"/><path d="M2.5 15a2 2 0 0 1 4 0v1h11v-1a2 2 0 0 1 4 0v4h-19v-4z"/><path d="M5 19v2M19 19v2"/></svg>
+            </span>
+            <h3>Ambiente confortável</h3>
+            <p>Salas silenciosas, climatizadas e higienizadas com iluminação natural acolhedora.</p>
+          </article>
+
+          <article class="benefit-card">
+            <span class="icon-square" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M9 15l2 2 4-4"/></svg>
+            </span>
+            <h3>Agendamento online</h3>
+            <p>Escolha o serviço, o dia e o horário de forma prática e transparente em poucos passos.</p>
+          </article>
+
+          <article class="benefit-card">
+            <span class="icon-square" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9 4V3h6v1"/><path d="M9 13l2 2 4-4"/></svg>
+            </span>
+            <h3>Acompanhamento individual</h3>
+            <p>Triagem prévia digital e registro seguro da sua evolução em cada visita.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 5 — PERGUNTAS FREQUENTES -->
+    <section class="faq-section" id="perguntas-frequentes">
+      <div class="container">
+        <div class="section-header section-header-center">
+          <h2>Perguntas frequentes</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3 class="faq-question">
+              <button class="faq-trigger" type="button" id="faq-trigger-1" aria-expanded="false" aria-controls="faq-panel-1">
+                <span>Como funciona a primeira avaliação?</span>
+                <svg class="faq-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path class="faq-icon-v" d="M12 5v14"/></svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-trigger-1">
+              <div class="faq-panel-inner"><p>A primeira avaliação é um momento de escuta e análise individualizada. Entendemos sua história, objetivos e necessidades antes de indicar qualquer caminho.</p></div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question">
+              <button class="faq-trigger" type="button" id="faq-trigger-2" aria-expanded="false" aria-controls="faq-panel-2">
+                <span>Como saber qual tratamento é mais indicado para mim?</span>
+                <svg class="faq-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path class="faq-icon-v" d="M12 5v14"/></svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-trigger-2">
+              <div class="faq-panel-inner"><p>A indicação é feita junto com você. Na avaliação, conversamos sobre seu momento, suas queixas e seus objetivos e, a partir disso, orientamos qual protocolo faz mais sentido: Drenagem Corporal, Facial ou Pós-operatória.</p></div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question">
+              <button class="faq-trigger" type="button" id="faq-trigger-3" aria-expanded="false" aria-controls="faq-panel-3">
+                <span>Estética e nutrição precisam ser feitas juntas?</span>
+                <svg class="faq-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path class="faq-icon-v" d="M12 5v14"/></svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-trigger-3">
+              <div class="faq-panel-inner"><p>Não necessariamente. Cada cuidado pode ser feito de forma independente, mas, quando fizer sentido para o seu objetivo, eles podem ser pensados de forma complementar. Na avaliação, indicamos o que é mais adequado para você, sem obrigatoriedade.</p></div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question">
+              <button class="faq-trigger" type="button" id="faq-trigger-4" aria-expanded="false" aria-controls="faq-panel-4">
+                <span>Quantas sessões podem ser necessárias?</span>
+                <svg class="faq-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path class="faq-icon-v" d="M12 5v14"/></svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-trigger-4">
+              <div class="faq-panel-inner"><p>Depende do seu objetivo, da sua rotina e de como o seu corpo responde. Algumas pessoas começam com uma sessão avulsa; outras preferem os pacotes de 5 ou 10 sessões para manter a continuidade do cuidado. A quantidade ideal é definida após a avaliação.</p></div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question">
+              <button class="faq-trigger" type="button" id="faq-trigger-5" aria-expanded="false" aria-controls="faq-panel-5">
+                <span>Quando os resultados começam a aparecer?</span>
+                <svg class="faq-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path class="faq-icon-v" d="M12 5v14"/></svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-trigger-5">
+              <div class="faq-panel-inner"><p>Cada pessoa responde de um jeito. É comum sentir relaxamento e sensação de leveza logo nas primeiras sessões, mas a evolução varia conforme o objetivo, a frequência dos atendimentos e a individualidade de cada organismo. Por isso, não trabalhamos com promessas de prazos fixos.</p></div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question">
+              <button class="faq-trigger" type="button" id="faq-trigger-6" aria-expanded="false" aria-controls="faq-panel-6">
+                <span>Existem contraindicações?</span>
+                <svg class="faq-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path class="faq-icon-v" d="M12 5v14"/></svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-6" role="region" aria-labelledby="faq-trigger-6">
+              <div class="faq-panel-inner"><p>Sim, algumas condições de saúde exigem avaliação prévia e, em certos casos, liberação médica antes do atendimento. Por isso realizamos uma triagem antes das sessões e, no caso da Drenagem Pós-operatória, a liberação médica é necessária. Em caso de dúvida, fale com a nossa equipe.</p></div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question">
+              <button class="faq-trigger" type="button" id="faq-trigger-7" aria-expanded="false" aria-controls="faq-panel-7">
+                <span>Como faço para agendar minha avaliação?</span>
+                <svg class="faq-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path class="faq-icon-v" d="M12 5v14"/></svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-7" role="region" aria-labelledby="faq-trigger-7">
+              <div class="faq-panel-inner"><p>Você pode agendar pela página de <a href="agendamento.html">Agendamento</a>, escolhendo o tratamento, o dia e o horário. Se preferir, nossa equipe também atende pelo WhatsApp.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 6 — PLANOS E PACOTES -->
+    <section class="packages-section" id="pacotes">
+      <div class="container">
+        <div class="section-header section-header-center">
+          <h2>Planos e pacotes</h2>
+          <p>Escolha uma sessão avulsa ou garanta continuidade ao seu cuidado com condições especiais.</p>
+        </div>
+
+        <div class="cards-grid cards-3">
+          <article class="package-card">
+            <h3>Sessão avulsa</h3>
+            <p class="package-price">R$ 160,00</p>
+            <p class="package-desc">Ideal para experimentar ou para momentos pontuais de cuidado.</p>
+            <ul class="check-list">
+              <li>1 sessão de drenagem linfática</li>
+              <li>Atendimento profissional individual</li>
+              <li>Agendamento online imediato</li>
+            </ul>
+            <a class="btn btn-outline btn-block" href="pacotes.html">Escolher sessão</a>
+          </article>
+
+          <article class="package-card">
+            <h3>Pacote de 5 sessões</h3>
+            <p class="package-price">R$ 750,00</p>
+            <p class="package-desc">Validade de 90 dias a partir da compra.</p>
+            <ul class="check-list">
+              <li>5 sessões com acompanhamento</li>
+              <li>Validade de 90 dias</li>
+              <li>Economia em relação à avulsa</li>
+            </ul>
+            <a class="btn btn-outline btn-block" href="pacotes.html">Comprar pacote</a>
+          </article>
+
+          <article class="package-card package-card-featured">
+            <h3>Pacote de 10 sessões <span class="badge badge-pink badge-small">Melhor valor</span></h3>
+            <p class="package-price">R$ 1.400,00</p>
+            <p class="package-desc">Validade de 90 dias a partir da compra.</p>
+            <ul class="check-list">
+              <li>10 sessões para rotina contínua</li>
+              <li>Validade de 90 dias</li>
+              <li>Melhor custo-benefício por sessão</li>
+            </ul>
+            <a class="btn btn-primary btn-block" href="pacotes.html">Comprar pacote</a>
+          </article>
+        </div>
+
+        <p class="section-link-center"><a class="link-arrow" href="pacotes.html">Ver todos os pacotes →</a></p>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 7 — DEPOIMENTOS -->
+    <section class="testimonials-section" id="depoimentos">
+      <div class="container">
+        <div class="section-header section-header-center">
+          <h2>Experiências na clínica</h2>
+          <p>Relatos ilustrativos do cuidado que buscamos oferecer em cada atendimento.</p>
+        </div>
+
+        <div class="cards-grid cards-3">
+          <article class="testimonial-card">
+            <blockquote>"Ambiente tranquilo e atendimento extremamente atencioso desde a recepção. Saio de cada sessão me sentindo renovada."</blockquote>
+            <footer class="testimonial-author">
+              <span class="avatar" aria-hidden="true">M.S.</span>
+              <span class="author-info">
+                <strong>Cliente M. S.</strong>
+                <span>Drenagem Corporal</span>
+              </span>
+            </footer>
+          </article>
+
+          <article class="testimonial-card">
+            <blockquote>"O agendamento online facilitou muito a minha rotina e o cuidado da equipe no pós-operatório me trouxe muita segurança."</blockquote>
+            <footer class="testimonial-author">
+              <span class="avatar" aria-hidden="true">C.A.</span>
+              <span class="author-info">
+                <strong>Cliente C. A.</strong>
+                <span>Drenagem Pós-operatória</span>
+              </span>
+            </footer>
+          </article>
+
+          <article class="testimonial-card">
+            <blockquote>"Espaço impecável, pontualidade e toque muito delicado na drenagem facial. Virou o meu momento favorito da semana."</blockquote>
+            <footer class="testimonial-author">
+              <span class="avatar" aria-hidden="true">R.L.</span>
+              <span class="author-info">
+                <strong>Cliente R. L.</strong>
+                <span>Drenagem Facial</span>
+              </span>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 8 — CONTATO / FORMULÁRIO RESUMIDO -->
+    <section class="contact-section" id="contato">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2>Fale com a clínica</h2>
+          <p class="contact-lead">Tem dúvidas sobre os tratamentos, horários ou liberação médica? Nossa equipe está pronta para acolher você.</p>
+
+          <ul class="contact-list">
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6 7-11.5A7 7 0 0 0 5 9.5C5 15 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              </span>
+              <span><strong>Endereço</strong>[Endereço da clínica — Rua, número e bairro]</span>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+              </span>
+              <span><strong>Horário de atendimento</strong>[Segunda a Sexta, 08h às 20h • Sábado, 09h às 14h]</span>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>
+              </span>
+              <span><strong>E-mail</strong>[contato@clinicadedrenagem.com.br]</span>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6" fill="currentColor"/></svg>
+              </span>
+              <span><strong>Instagram</strong>[@clinicadedrenagemlinfatica]</span>
+            </li>
+          </ul>
+
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer">Conversar pelo WhatsApp</a>
+            <a class="link-arrow" href="contato.html">Ver página de contato →</a>
+          </div>
+        </div>
+
+        <div class="contact-box">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="contact-name">Nome</label>
+              <input type="text" id="contact-name" name="nome" placeholder="Seu nome" autocomplete="name" maxlength="80" required aria-describedby="error-name">
+              <span class="field-error" id="error-name" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="contact-email">E-mail</label>
+              <input type="email" id="contact-email" name="email" placeholder="voce@exemplo.com.br" autocomplete="email" maxlength="254" required aria-describedby="error-email">
+              <span class="field-error" id="error-email" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Assunto</label>
+              <select id="contact-subject" name="assunto" required aria-describedby="error-subject">
+                <option value="" selected disabled>Selecione o assunto</option>
+                <option value="corporal">Drenagem Linfática Corporal</option>
+                <option value="facial">Drenagem Linfática Facial</option>
+                <option value="pos-operatoria">Drenagem Linfática Pós-operatória</option>
+              </select>
+              <span class="field-error" id="error-subject" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Mensagem</label>
+              <textarea id="contact-message" name="mensagem" rows="5" placeholder="Escreva sua dúvida ou solicitação..." maxlength="1000" required aria-describedby="hint-message error-message"></textarea>
+              <span class="field-hint" id="hint-message">Mínimo de 50 caracteres. <span id="count-message">0</span>/1000</span>
+              <span class="field-error" id="error-message" role="alert"></span>
+            </div>
+            <button class="btn btn-primary btn-block" id="contact-submit" type="submit">Enviar mensagem</button>
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 9 — CHAMADA FINAL / CTA -->
+    <section class="final-cta">
+      <div class="container">
+        <h2>Reserve um momento para cuidar de você.</h2>
+        <a class="btn btn-primary" href="agendamento.html">Agendar agora</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SEÇÃO 10 — RODAPÉ -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-brand">
+          <h3>Clínica de Drenagem Linfática</h3>
+          <p>Bem-estar, saúde e beleza de forma prática e segura, com atendimento individualizado.</p>
+        </div>
+
+        <nav class="footer-col" aria-label="Navegação do rodapé">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="./index.html">Início</a></li>
+            <li><a href=".servicos.html">Serviços</a></li>
+            <li><a href="pacotes.html">Pacotes</a></li>
+            <li><a href="agendamento.html">Agendamento</a></li>
+            <li><a href="anamnese.html">Anamnese Digital</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-col">
+          <h4>Tratamentos</h4>
+          <ul>
+            <li>Drenagem Corporal</li>
+            <li>Drenagem Facial</li>
+            <li>Drenagem Pós-operatória</li>
+            <li>Acesso Profissional</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contato e Privacidade</h4>
+          <ul>
+            <li>[contato@clinicadedrenagem.com.br]</li>
+            <li>Instagram: [@clinicadedrenagemlinfatica]</li>
+            <li><a href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer">WhatsApp da clínica</a></li>
+            <li class="footer-lgpd">Dados protegidos conforme a LGPD (Lei nº 13.709/2018).</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Clínica de Drenagem Linfática. Todos os direitos reservados.</p>
+        <ul class="footer-legal">
+          <li><a href="politica-de-privacidade.html">Política de Privacidade</a></li>
+          <li><a href="lgpd.html">Informações LGPD</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

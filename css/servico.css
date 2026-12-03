@@ -1,0 +1,205 @@
+/* ---------- Seção 1: introdução ---------- */
+
+.services-intro {
+  padding: 56px 0 40px;
+  background: var(--color-bg-beige);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.services-intro h1 {
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.services-intro p {
+  max-width: 680px;
+  margin-top: 14px;
+  font-size: 17.5px;
+  color: var(--color-text-muted);
+}
+
+/* ---------- Seção 2: listagem dos tratamentos ---------- */
+.services-list-section {
+  padding: 48px 0 80px;
+  background: var(--color-bg-beige);
+}
+
+.services-list {
+  display: grid;
+  gap: 28px;
+}
+
+/* ---------- Card do serviço (imagem à esquerda, conteúdo à direita) ---------- */
+.service-card {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  overflow: hidden;
+  scroll-margin-top: 100px;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  transition: background-color .2s ease, border-color .2s ease;
+}
+
+.service-card:hover { background: var(--color-card-hover, #F0EFEC); }
+
+/* Card aberto por link com âncora (ex.: servicos.html#drenagem-facial) */
+.service-card.is-target { border-color: var(--color-primary); }
+
+/* Foto: ocupa toda a coluna e dá zoom leve ao passar o mouse no card */
+.service-media {
+  position: relative;
+  min-height: 320px;
+  border: 0;
+  border-radius: 0;
+  border-right: 1px solid var(--color-border);
+  background: var(--color-bg-card-beige);
+}
+
+.service-media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .4s ease;
+}
+
+.service-card:hover .service-media img { transform: scale(1.06); }
+
+/* ---------- Conteúdo ---------- */
+.service-content {
+  display: flex;
+  flex-direction: column;
+  padding: 32px 36px;
+}
+
+.service-content h2 { font-size: 26px; font-weight: 600; }
+
+.service-badges { margin-top: 12px; }
+
+.service-description {
+  margin-top: 14px;
+  font-size: 16px;
+  color: var(--color-text-muted);
+}
+
+/* Aviso de segurança do pós-operatório */
+.service-alert {
+  margin-top: 18px;
+  padding: 14px 16px;
+  font-size: 14.5px;
+  color: var(--color-text-main);
+  background: var(--color-bg-card-beige);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+
+.service-alert strong { font-weight: 600; }
+
+/* Benefícios e contraindicações lado a lado */
+.service-blocks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 28px;
+  margin-top: 22px;
+}
+
+.service-block h3 { font-size: 15px; font-weight: 600; }
+
+.service-list { display: grid; gap: 8px; margin: 10px 0 0; }
+
+.service-list li {
+  position: relative;
+  padding-left: 26px;
+  font-size: 14.5px;
+  color: var(--color-text-muted);
+}
+
+/* Contraindicações: marcador discreto na cor de destaque já existente */
+.service-list-restrictions li::before {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 9px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-badge-pink-text);
+}
+
+/* O ícone de check vem do CSS global (.check-list); aqui só ajustamos a cor do texto */
+.service-list.check-list li { font-size: 14.5px; }
+
+.service-note {
+  margin-top: 22px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.service-cta {
+  align-self: flex-start;
+  margin-top: 18px;
+}
+
+/* ==========================================================================
+   Responsividade
+   ========================================================================== */
+
+/* Tablet: menos espaçamento e colunas ajustadas */
+@media (max-width: 1024px) {
+  .service-card { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); }
+  .service-content { padding: 26px 24px; }
+  .service-blocks { grid-template-columns: 1fr; gap: 18px; }
+  .service-media { min-height: 280px; }
+}
+
+/* Mobile: card vertical, imagem acima do conteúdo, botão em largura total */
+@media (max-width: 760px) {
+  .services-intro { padding: 40px 0 28px; }
+  .services-intro h1 { font-size: 32px; }
+  .services-intro p { font-size: 16px; }
+
+  .services-list-section { padding: 32px 0 56px; }
+
+  .service-card { grid-template-columns: 1fr; }
+
+  .service-media {
+    min-height: 0;
+    aspect-ratio: 16 / 10;
+    border-right: 0;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .service-content { padding: 22px 18px 24px; }
+  .service-content h2 { font-size: 23px; }
+
+  .service-cta { align-self: stretch; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .service-media img { transition: none; }
+  .service-card:hover .service-media img { transform: none; }
+}
+
+/* ===== Zigue-zague: cards pares com a foto à direita ===== */
+@media (min-width: 761px) {
+  .service-card:nth-child(even) {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  }
+  .service-card:nth-child(even) .service-media {
+    order: 2;
+    border-right: 0;
+    border-left: 1px solid var(--color-border);
+  }
+  .service-card:nth-child(even) .service-content { order: 1; }
+}
+
+@media (min-width: 761px) and (max-width: 1024px) {
+  .service-card:nth-child(even) {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  }
+}

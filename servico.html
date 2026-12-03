@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Serviços | Clínica de Drenagem Linfática</title>
+  <meta name="description" content="Conheça as três modalidades de drenagem linfática da clínica: corporal, facial e pós-operatória, sempre com triagem prévia para a sua segurança.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <!-- CSS global (mesmo da página inicial) + CSS exclusivo desta página -->
+  <link rel="stylesheet" href="./css/index.css">
+  <link rel="stylesheet" href="./css/servico.css">
+  <link rel="shortcut icon" href="./imgs/favicon-32x32.png" type="image/x-icon">
+</head>
+<body>
+
+  <!-- HEADER FIXO (igual ao da página inicial) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Clínica de Drenagem Linfática — Início">
+        <img class="brand-icon" src="./imgs/logo.png" alt="" width="44" height="44">
+        <span class="brand-text">
+          <span class="brand-title">Clínica de Drenagem Linfática</span>
+          <span class="brand-subtitle">Saúde, beleza e bem-estar</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+        <svg class="icon-open" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Início</a></li>
+          <li><a class="nav-link is-active" href="servicos.html" aria-current="page">Serviços</a></li>
+          <li><a class="nav-link" href="pacotes.html">Pacotes</a></li>
+          <li><a class="nav-link" href="agendamento.html">Agendamento</a></li>
+          <li><a class="nav-link" href="contato.html">Contato</a></li>
+          <li>
+            <a class="nav-link nav-link-client" href="espaco-cliente.html">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+              Área do cliente
+            </a>
+          </li>
+          <li class="nav-cta-mobile"><a class="btn btn-primary" href="agendamento.html">Agendar sessão</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn-primary header-cta" href="agendamento.html">Agendar sessão</a>
+    </div>
+  </header>
+
+  <!-- BOTÃO FLUTUANTE DE WHATSAPP -->
+  <!-- Substitua o número no link pelo WhatsApp real da clínica (formato 55 + DDD + número) -->
+  <a class="whatsapp-float" href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer" aria-label="Conversar pelo WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.2A8.5 8.5 0 1 1 20 11.5z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 .8c-1-.4-1.9-1.300-2.300-2.300l.8-1-1-2L9 8.500z"/></svg>
+  </a>
+
+  <main>
+
+    <!-- SEÇÃO 1 — INTRODUÇÃO -->
+    <section class="services-intro">
+      <div class="container">
+        <h1>Nossos Serviços</h1>
+        <p>Conheça em detalhes as três modalidades de drenagem linfática oferecidas na clínica, sempre com triagem prévia para sua segurança.</p>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 2 — LISTAGEM DOS TRATAMENTOS -->
+    <section class="services-list-section">
+            <div class="container services-list">
+
+        <!-- CARD 1 — DRENAGEM CORPORAL (foto à esquerda) -->
+        <article class="service-card" id="drenagem-corporal">
+          <div class="media-frame service-media">
+            <img src="./imgs/drenagem-corporal-servicos.webp" alt="Atendimento de drenagem linfática corporal" width="560" height="460" loading="lazy">
+          </div>
+          <div class="service-content">
+            <h2>Drenagem Corporal</h2>
+            <p class="service-badges"><span class="badge badge-pink">50 minutos • R$ 160,00</span></p>
+            <p class="service-description">Massagem realizada com movimentos rítmicos, suaves e precisos em todo o corpo, promovendo o relaxamento, o conforto e a sensação de bem-estar.</p>
+
+            <div class="service-blocks">
+              <div class="service-block">
+                <h3>Benefícios e indicações</h3>
+                <ul class="check-list service-list">
+                  <li>Sensação de leveza e conforto corporal.</li>
+                  <li>Momento de relaxamento e autocuidado.</li>
+                  <li>Adaptação às necessidades específicas definidas na avaliação.</li>
+                </ul>
+              </div>
+              <div class="service-block">
+                <h3>Contraindicações</h3>
+                <ul class="service-list service-list-restrictions">
+                  <li>Trombose ativa.</li>
+                  <li>Infecção aguda ou febre.</li>
+                  <li>Condições médicas que contraindiquem a técnica.</li>
+                </ul>
+              </div>
+            </div>
+
+            <p class="service-note">Disponível em sessões avulsas ou pacotes.</p>
+            <a class="btn btn-primary service-cta" href="agendamento.html">Agendar drenagem corporal</a>
+          </div>
+        </article>
+
+        <!-- CARD 2 — DRENAGEM FACIAL (foto à direita) -->
+        <article class="service-card" id="drenagem-facial">
+          <div class="media-frame service-media">
+            <img src="./imgs/drenagem-facial-servicos.avif" alt="Atendimento de drenagem linfática facial" width="560" height="460" loading="lazy">
+          </div>
+          <div class="service-content">
+            <h2>Drenagem Facial</h2>
+            <p class="service-badges"><span class="badge badge-pink">40 minutos • R$ 150,00</span></p>
+            <p class="service-description">Técnica delicada aplicada na face, pescoço e colo, ideal para aliviar tensões do dia a dia e proporcionar sensação de frescor e conforto.</p>
+
+            <div class="service-blocks">
+              <div class="service-block">
+                <h3>Benefícios e indicações</h3>
+                <ul class="check-list service-list">
+                  <li>Relaxamento da musculatura facial.</li>
+                  <li>Cuidado suave para a rotina de beleza.</li>
+                  <li>Adaptação às indicações específicas definidas na avaliação.</li>
+                </ul>
+              </div>
+              <div class="service-block">
+                <h3>Contraindicações</h3>
+                <ul class="service-list service-list-restrictions">
+                  <li>Infecções ou lesões ativas na região.</li>
+                  <li>Quadro febril agudo.</li>
+                  <li>Outras restrições conforme avaliação profissional.</li>
+                </ul>
+              </div>
+            </div>
+
+            <p class="service-note">Valor sujeito à tabela vigente na clínica.</p>
+            <a class="btn btn-primary service-cta" href="agendamento.html">Agendar drenagem facial</a>
+          </div>
+        </article>
+
+        <!-- CARD 3 — DRENAGEM PÓS-OPERATÓRIA (foto à esquerda) -->
+        <article class="service-card" id="drenagem-pos-operatoria">
+          <div class="media-frame service-media">
+            <img src="./imgs/drenagem-pos-operatorio-servicos.jfif" alt="Ambiente clínico para drenagem linfática pós-operatória" width="560" height="460" loading="lazy">
+          </div>
+          <div class="service-content">
+            <h2>Drenagem Pós-operatória</h2>
+            <p class="service-badges"><span class="badge badge-pink">Sob avaliação médica</span></p>
+            <p class="service-description">Atendimento especializado e cuidadoso para clientes em fase de recuperação cirúrgica, respeitando rigorosamente as orientações do médico responsável.</p>
+
+            <p class="service-alert" role="note"><strong>Requisitos de liberação médica:</strong> Para sua segurança, este atendimento requer avaliação prévia da clínica e apresentação de liberação médica formal antes da confirmação.</p>
+
+            <div class="service-blocks">
+              <div class="service-block">
+                <h3>Indicações</h3>
+                <ul class="check-list service-list">
+                  <li>Período pós-operatório com autorização médica.</li>
+                  <li>Acompanhamento conforme orientações médicas.</li>
+                  <li>Planejamento de atendimentos individualizado pela clínica.</li>
+                </ul>
+              </div>
+              <div class="service-block">
+                <h3>Contraindicações</h3>
+                <ul class="service-list service-list-restrictions">
+                  <li>Ausência de liberação médica.</li>
+                  <li>Trombose ativa, infecções agudas ou febre.</li>
+                  <li>Outras restrições identificadas na avaliação profissional.</li>
+                </ul>
+              </div>
+            </div>
+
+            <p class="service-note">A partir de R$ 180,00 (mediante avaliação).</p>
+            <a class="btn btn-primary service-cta" href="agendamento.html">Agendar drenagem pós-operatória</a>
+          </div>
+        </article>
+
+        <!-- CARD 4 — NOVO (exemplo: pernas e membros inferiores) (foto à direita) -->
+        <article class="service-card" id="drenagem-pernas">
+          <div class="media-frame service-media">
+            <img src="./imgs/drenagem-pernas-servicos.jfif" alt="Atendimento de drenagem linfática para pernas e membros inferiores" width="560" height="460" loading="lazy">
+          </div>
+          <div class="service-content">
+            <h2>Drenagem de Pernas</h2>
+            <p class="service-badges"><span class="badge badge-pink">40 minutos • Valor sob consulta</span></p>
+            <p class="service-description">Sessão focada em pernas e membros inferiores, com movimentos suaves e contínuos que proporcionam sensação de leveza e conforto no fim do dia.</p>
+
+            <div class="service-blocks">
+              <div class="service-block">
+                <h3>Benefícios e indicações</h3>
+                <ul class="check-list service-list">
+                  <li>Sensação de leveza nas pernas.</li>
+                  <li>Conforto para quem passa muitas horas em pé ou sentado.</li>
+                  <li>Adaptação às necessidades definidas na avaliação.</li>
+                </ul>
+              </div>
+              <div class="service-block">
+                <h3>Contraindicações</h3>
+                <ul class="service-list service-list-restrictions">
+                  <li>Trombose ativa.</li>
+                  <li>Infecção aguda ou febre.</li>
+                  <li>Outras restrições conforme avaliação profissional.</li>
+                </ul>
+              </div>
+            </div>
+
+            <p class="service-note">Valor e duração a confirmar com a clínica.</p>
+            <a class="btn btn-primary service-cta" href="agendamento.html">Agendar drenagem de pernas</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ (igual ao da página inicial) -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-brand">
+          <h3>Clínica de Drenagem Linfática</h3>
+          <p>Bem-estar, saúde e beleza de forma prática e segura, com atendimento individualizado.</p>
+        </div>
+
+        <nav class="footer-col" aria-label="Navegação do rodapé">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="./index.html">Início</a></li>
+            <li><a href="./servico.html">Serviços</a></li>
+            <li><a href="pacotes.html">Pacotes</a></li>
+            <li><a href="agendamento.html">Agendamento</a></li>
+            <li><a href="anamnese.html">Anamnese Digital</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-col">
+          <h4>Tratamentos</h4>
+          <ul>
+            <li>Drenagem Corporal</li>
+            <li>Drenagem Facial</li>
+            <li>Drenagem Pós-operatória</li>
+            <li>Acesso Profissional</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contato e Privacidade</h4>
+          <ul>
+            <li>[contato@clinicadedrenagem.com.br]</li>
+            <li>Instagram: [@clinicadedrenagemlinfatica]</li>
+            <li><a href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer">WhatsApp da clínica</a></li>
+            <li class="footer-lgpd">Dados protegidos conforme a LGPD (Lei nº 13.709/2018).</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Clínica de Drenagem Linfática. Todos os direitos reservados.</p>
+        <ul class="footer-legal">
+          <li><a href="politica-de-privacidade.html">Política de Privacidade</a></li>
+          <li><a href="lgpd.html">Informações LGPD</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS global (menu mobile e link ativo) + JS exclusivo desta página -->
+  <script src="./js/script.js"></script>
+  <script src="./js/servico.js"></script>
+</body>
+</html>
