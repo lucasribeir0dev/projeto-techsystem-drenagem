@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agendamento Online — Clínica de Drenagem Linfática</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&family=Open+Sans:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block"
+    rel="stylesheet">
+  <!-- CSS global (mesmo da página inicial) + CSS exclusivo desta página -->
+  <link rel="stylesheet" href="./css/index.css">
+  <link rel="stylesheet" href="./css/agendamento.css">
+</head>
+
+<body>
+
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Clínica de Drenagem Linfática — Início">
+        <img class="brand-icon" src="./imgs/logo.png" alt="" width="44" height="44">
+        <span class="brand-text">
+          <span class="brand-title">Clínica de Drenagem Linfática</span>
+          <span class="brand-subtitle">Saúde, beleza e bem-estar</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+        <svg class="icon-open" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+        <svg class="icon-close" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a class="nav-link is-active" href="./index.html" aria-current="page">Início</a></li>
+          <li><a class="nav-link" href="./servico.html">Serviços</a></li>
+          <li><a class="nav-link" href="./pacotes.html">Pacotes</a></li>
+          <li><a class="nav-link" href="./agendamento.html">Agendamento</a></li>
+          <li><a class="nav-link" href="./index.html#contato">Contato</a></li>
+          <li>
+            <a class="nav-link nav-link-client" href="espaco-cliente.html">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" />
+              </svg>
+              Área do cliente
+            </a>
+          </li>
+          <li class="nav-cta-mobile"><a class="btn btn-primary" href="agendamento.html">Agendar sessão</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn-primary header-cta" href="agendamento.html">Agendar sessão</a>
+    </div>
+  </header>
+  <!-- BOTÃO FLUTUANTE DE WHATSAPP -->
+  <!-- Substitua o número no link pelo WhatsApp real da clínica -->
+  <a class="whatsapp-float" href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer" aria-label="Conversar pelo WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.2A8.5 8.5 0 1 1 20 11.5z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 .8c-1-.4-1.9-1.3-2.3-2.3l.8-1-1-2L9 8.5z"/></svg>
+  </a>
+
+  <main class="main-content">
+    <div class="page-header">
+      <h1 class="page-title">Agendamento Online</h1>
+      <p class="page-subtitle">Siga as etapas abaixo para reservar sua sessão com praticidade e segurança.</p>
+    </div>
+
+    <!-- Indicador de Progresso -->
+    <nav aria-label="Etapas do agendamento" class="stepper-nav">
+      <ol class="stepper-list">
+        <li data-step-ind="1" class="step-ind active">
+          <span class="step-num tabular-nums">1</span>
+          <span class="step-label">Serviço</span>
+        </li>
+        <li data-step-ind="2" class="step-ind">
+          <span class="step-num tabular-nums">2</span>
+          <span class="step-label">Horário</span>
+        </li>
+        <li data-step-ind="3" class="step-ind">
+          <span class="step-num tabular-nums">3</span>
+          <span class="step-label">Saúde</span>
+        </li>
+        <li data-step-ind="4" class="step-ind">
+          <span class="step-num tabular-nums">4</span>
+          <span class="step-label">Confirmação</span>
+        </li>
+      </ol>
+    </nav>
+
+    <!-- Escolha do serviço -->
+    <section id="step1" class="step-panel is-visible">
+      <div>
+        <h2 class="section-title">1. Escolha o tratamento</h2>
+        <div class="services-grid" id="serviceOptions">
+          <button type="button" data-service="Drenagem Corporal" data-price="R$ 160,00" class="service-card selected">
+            <div class="service-card-top">
+              <span class="service-name">Drenagem Corporal</span>
+              <span class="material-symbols-outlined icon-checked" aria-hidden="true">check_circle</span>
+            </div>
+            <p class="service-meta tabular-nums">50 min • R$ 160,00</p>
+            <p class="service-desc">Conforto corporal e relaxamento profundo.</p>
+          </button>
+
+          <button type="button" data-service="Drenagem Facial" data-price="R$ 150,00" class="service-card">
+            <div class="service-card-top">
+              <span class="service-name">Drenagem Facial</span>
+              <span class="material-symbols-outlined icon-unchecked" aria-hidden="true">radio_button_unchecked</span>
+            </div>
+            <p class="service-meta tabular-nums">40 min • R$ 150,00</p>
+            <p class="service-desc">Toque suave para face e região cervical.</p>
+          </button>
+
+          <button type="button" data-service="Drenagem Pós-operatória" data-price="R$ 180,00" class="service-card">
+            <div class="service-card-top">
+              <span class="service-name">Drenagem Pós-operatória</span>
+              <span class="material-symbols-outlined icon-unchecked" aria-hidden="true">radio_button_unchecked</span>
+            </div>
+            <p class="service-meta tabular-nums">50 min • R$ 180,00</p>
+            <p class="service-desc">Requer avaliação e liberação médica.</p>
+          </button>
+        </div>
+      </div>
+
+      <div class="two-col-grid">
+        <label class="field-label">
+          <span class="field-caption">Profissional de preferência</span>
+          <select id="profSelect" class="form-control">
+            <option value="Primeiro disponível">Primeiro disponível</option>
+            <option value="Dra. Camila Mendes">Dra. Camila Mendes</option>
+            <option value="Dra. Juliana Costa">Dra. Juliana Costa</option>
+          </select>
+        </label>
+
+        <label class="field-label">
+          <span class="field-caption">Unidade da clínica</span>
+          <select id="unitSelect" class="form-control">
+            <option value="Unidade Principal (Sala 01)">Unidade Principal</option>
+            <option value="Unidade Sul (Sala 03)">Unidade Sul</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="actions-end">
+        <button type="button" onclick="goToStep(2)" class="btn-primary">
+          <span>Escolher data e horário</span>
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Escolha da Data -->
+    <section id="step2" class="step-panel">
+      <div>
+        <h2 class="section-title">2. Selecione a data e o horário</h2>
+        <p class="section-desc">Horários ocupados ficam indisponíveis automaticamente para evitar conflitos.</p>
+      </div>
+
+      <div class="datetime-layout">
+        <!-- Calendario -->
+        <div class="calendar-col">
+          <div class="calendar-box">
+            <div class="calendar-header">
+              <span class="calendar-month">Dezembro 2026</span>
+              <div class="calendar-legend">
+                <span class="legend-item"><span class="legend-dot selected"></span>Selecionado</span>
+                <span class="legend-item"><span class="legend-dot disabled"></span>Indisponível</span>
+              </div>
+            </div>
+            <div class="weekdays-row">
+              <span>Dom</span><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span>
+            </div>
+            <div class="calendar-grid tabular-nums" id="calendarGrid">
+              <button type="button" disabled class="date-btn muted-out">29</button>
+              <button type="button" disabled class="date-btn muted-out">30</button>
+              <button type="button" onclick="selectDate(this, '01/12/2026')" class="date-btn">1</button>
+              <button type="button" onclick="selectDate(this, '02/12/2026')" class="date-btn selected">2</button>
+              <button type="button" onclick="selectDate(this, '03/12/2026')" class="date-btn">3</button>
+              <button type="button" onclick="selectDate(this, '04/12/2026')" class="date-btn">4</button>
+              <button type="button" onclick="selectDate(this, '05/12/2026')" class="date-btn">5</button>
+              <button type="button" disabled class="date-btn blocked">6</button>
+              <button type="button" onclick="selectDate(this, '07/12/2026')" class="date-btn">7</button>
+              <button type="button" onclick="selectDate(this, '08/12/2026')" class="date-btn">8</button>
+              <button type="button" disabled class="date-btn blocked">9</button>
+              <button type="button" onclick="selectDate(this, '10/12/2026')" class="date-btn">10</button>
+              <button type="button" onclick="selectDate(this, '11/12/2026')" class="date-btn">11</button>
+              <button type="button" onclick="selectDate(this, '12/12/2026')" class="date-btn">12</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Horarios -->
+        <div class="slots-col">
+          <div>
+            <span class="slots-title">Horários para <span id="selectedDateLabel"
+                class="slots-date-highlight tabular-nums">02/12/2026</span></span>
+          </div>
+          <div class="slots-grid tabular-nums" id="timeSlots">
+            <button type="button" onclick="selectTime(this, '09:00')" class="time-btn">09:00</button>
+            <button type="button" disabled class="time-btn" title="Horário indisponível">10:00</button>
+            <button type="button" onclick="selectTime(this, '11:00')" class="time-btn">11:00</button>
+            <button type="button" onclick="selectTime(this, '14:00')" class="time-btn selected">14:00</button>
+            <button type="button" disabled class="time-btn" title="Horário indisponível">15:30</button>
+            <button type="button" onclick="selectTime(this, '16:30')" class="time-btn">16:30</button>
+            <button type="button" onclick="selectTime(this, '18:00')" class="time-btn">18:00</button>
+            <button type="button" onclick="selectTime(this, '19:00')" class="time-btn">19:00</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="actions-between">
+        <button type="button" onclick="goToStep(1)" class="btn-secondary">Voltar</button>
+        <button type="button" onclick="goToStep(3)" class="btn-primary">Continuar para saúde</button>
+      </div>
+    </section>
+
+    <!-- Triagem de saúde -->
+    <section id="step3" class="step-panel">
+      <div class="step3-top">
+        <div>
+          <h2 class="section-title" style="margin-bottom: 4px;">3. Seus dados e triagem de saúde</h2>
+          <p class="section-desc">Informações protegidas e acessíveis apenas à equipe autorizada.</p>
+        </div>
+        <a href="./painel-cliente.html" class="login-link">Já possui conta? Entrar</a>
+      </div>
+
+      <div class="form-grid-2">
+        <label class="field-label">
+          <span class="field-caption">Nome completo *</span>
+          <input id="custName" type="text" placeholder="Mariana Oliveira" class="form-control">
+        </label>
+        <label class="field-label">
+          <span class="field-caption">CPF *</span>
+          <input id="custCpf" type="text" placeholder="123.456.789-00" class="form-control tabular-nums">
+        </label>
+        <label class="field-label">
+          <span class="field-caption">E-mail *</span>
+          <input id="custEmail" type="email" placeholder="mariana.oliveira@exemplo.com.br" class="form-control">
+        </label>
+        <label class="field-label">
+          <span class="field-caption">WhatsApp *</span>
+          <input id="custPhone" type="tel" maxlength="11" placeholder="(11) 99999-0000"
+            class="form-control tabular-nums">
+        </label>
+      </div>
+
+      <div class="screening-block">
+        <h3 class="subheading">Questionário de segurança</h3>
+        <div class="questions-grid" id="healthQuestions">
+          <div class="question-card">
+            <span class="question-text">Está gestante?</span>
+            <div class="radio-group">
+              <label class="radio-option"><input type="radio" name="q_gestante" value="sim"
+                  onchange="checkRisk()">Sim</label>
+              <label class="radio-option"><input type="radio" name="q_gestante" value="nao" checked
+                  onchange="checkRisk()">Não</label>
+            </div>
+          </div>
+
+          <div class="question-card">
+            <span class="question-text">Possui histórico de cirurgias recentes?</span>
+            <div class="radio-group">
+              <label class="radio-option"><input type="radio" name="q_cirurgia" value="sim"
+                  onchange="checkRisk()">Sim</label>
+              <label class="radio-option"><input type="radio" name="q_cirurgia" value="nao" checked
+                  onchange="checkRisk()">Não</label>
+            </div>
+          </div>
+
+          <div class="question-card">
+            <span class="question-text">Possui alergias?</span>
+            <div class="radio-group">
+              <label class="radio-option"><input type="radio" name="q_alergia" value="sim"
+                  onchange="checkRisk()">Sim</label>
+              <label class="radio-option"><input type="radio" name="q_alergia" value="nao" checked
+                  onchange="checkRisk()">Não</label>
+            </div>
+          </div>
+
+          <div class="question-card">
+            <span class="question-text">Possui trombose ativa?</span>
+            <div class="radio-group">
+              <label class="radio-option"><input type="radio" name="q_trombose" value="sim" data-absolute="true"
+                  onchange="checkRisk()">Sim</label>
+              <label class="radio-option"><input type="radio" name="q_trombose" value="nao" checked
+                  onchange="checkRisk()">Não</label>
+            </div>
+          </div>
+
+          <div class="question-card">
+            <span class="question-text">Está com infecção aguda ou febre?</span>
+            <div class="radio-group">
+              <label class="radio-option"><input type="radio" name="q_febre" value="sim" data-absolute="true"
+                  onchange="checkRisk()">Sim</label>
+              <label class="radio-option"><input type="radio" name="q_febre" value="nao" checked
+                  onchange="checkRisk()">Não</label>
+            </div>
+          </div>
+
+          <div class="question-card">
+            <span class="question-text">Está em período pós-operatório?</span>
+            <div class="radio-group">
+              <label class="radio-option"><input type="radio" name="q_posop" value="sim"
+                  onchange="checkRisk()">Sim</label>
+              <label class="radio-option"><input type="radio" name="q_posop" value="nao" checked
+                  onchange="checkRisk()">Não</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Aviso de risco de Saúde -->
+        <div id="riskAlert" class="risk-alert" role="alert">
+          <span class="material-symbols-outlined risk-icon" aria-hidden="true">warning</span>
+          <div>
+            <p class="risk-title">Para sua segurança, este procedimento exige avaliação prévia e possível liberação
+              médica. Entre em contato com nossa equipe.</p>
+            <p id="absoluteBlockMsg" class="risk-block-msg">O agendamento automático fica suspenso quando há
+              contraindicação absoluta identificada.</p>
+          </div>
+        </div>
+
+        <label class="lgpd-label">
+          <input type="checkbox" checked>
+          <span class="lgpd-text">Concordo com a Política de Privacidade e autorizo o tratamento dos meus dados
+            pessoais e de saúde exclusivamente para triagem e atendimento, nos termos da LGPD.</span>
+        </label>
+      </div>
+
+      <div class="actions-between">
+        <button type="button" onclick="goToStep(2)" class="btn-secondary">Voltar</button>
+        <button id="toStep4Btn" type="button" onclick="goToStep(4)" class="btn-primary">Revisar e confirmar</button>
+      </div>
+    </section>
+
+    <!-- Confirmação -->
+    <section id="step4" class="step-panel">
+      <div id="confirmView" class="confirm-view">
+        <h2 class="section-title" style="margin-bottom: 0;">4. Confirmação do agendamento</h2>
+
+        <div class="two-col-grid">
+          <div class="summary-box">
+            <h3 class="box-title">Resumo da sessão</h3>
+            <p class="summary-item">Serviço: <strong id="sumService">Drenagem Corporal</strong></p>
+            <p class="summary-item">Profissional: <strong id="sumProf">Primeiro disponível</strong></p>
+            <p class="summary-item">Unidade: <strong id="sumUnit">Unidade Principal</strong></p>
+            <p class="summary-item tabular-nums">Data e horário: <strong id="sumDateTime" class="highlight">02/12/2026
+                às 14:00</strong></p>
+            <p class="summary-item tabular-nums">Valor: <strong id="sumPrice">R$ 160,00</strong></p>
+          </div>
+
+          <div class="summary-box">
+            <h3 class="box-title">Opção de pagamento</h3>
+            <label class="payment-option active-pay">
+              <input type="radio" name="payOption" checked>
+              <div>
+                <p class="pay-title">Sinal via Pix para reserva</p>
+                <p class="pay-desc">Garante o horário escolhido imediatamente.</p>
+              </div>
+            </label>
+            <label class="payment-option">
+              <input type="radio" name="payOption">
+              <div>
+                <p class="pay-title">Pagamento integral no local</p>
+                <p class="pay-desc">Realizado na recepção no dia da sessão.</p>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <div class="actions-between">
+          <button type="button" onclick="goToStep(3)" class="btn-secondary">Voltar</button>
+          <button type="button" onclick="confirmBooking()" class="btn-primary">Confirmar agendamento</button>
+        </div>
+      </div>
+
+      <div id="successView" class="success-view">
+        <div class="success-badge">
+          <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+        </div>
+        <h2 class="section-title" style="margin-bottom: 0;">Agendamento realizado com sucesso!</h2>
+        <p class="success-msg">
+          Enviamos os detalhes da sua sessão para o seu e-mail e WhatsApp. Estamos esperando por você.
+        </p>
+        <div class="success-actions">
+          <a href="./painel-cliente.html" class="btn-primary">Ir para Área do Cliente</a>
+          <a href="./index.html" class="btn-secondary">Voltar ao início</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!--RODAPÉ -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-brand">
+          <h3>Clínica de Drenagem Linfática</h3>
+          <p>Bem-estar, saúde e beleza de forma prática e segura, com atendimento individualizado.</p>
+        </div>
+
+        <nav class="footer-col" aria-label="Navegação do rodapé">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="./index.html">Início</a></li>
+            <li><a href="./servicos.html">Serviços</a></li>
+            <li><a href="pacotes.html">Pacotes</a></li>
+            <li><a href="agendamento.html">Agendamento</a></li>
+            <li><a href="anamnese.html">Anamnese Digital</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-col">
+          <h4>Tratamentos</h4>
+          <ul>
+            <li>Drenagem Corporal</li>
+            <li>Drenagem Facial</li>
+            <li>Drenagem Pós-operatória</li>
+            <li>Acesso Profissional</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contato e Privacidade</h4>
+          <ul>
+            <li>[contato@clinicadedrenagem.com.br]</li>
+            <li>Instagram: [@clinicadedrenagemlinfatica]</li>
+            <li><a href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer">WhatsApp da clínica</a></li>
+            <li class="footer-lgpd">Dados protegidos conforme a LGPD (Lei nº 13.709/2018).</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Clínica de Drenagem Linfática. Todos os direitos reservados.</p>
+        <ul class="footer-legal">
+          <li><a href="politica-de-privacidade.html">Política de Privacidade</a></li>
+          <li><a href="lgpd.html">Informações LGPD</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+    <!-- JS global (menu mobile e link ativo) + JS exclusivo desta página -->
+  <script src="./js/script.js"></script>
+  <script src="./js/agendamento.js"></script>
+</body>
+
+</html>

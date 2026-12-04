@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anamnese Digital — Clínica de Drenagem Linfática</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&family=Open+Sans:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block"
+    rel="stylesheet">
+  <!-- CSS global (mesmo da página inicial) + CSS exclusivo desta página -->
+  <link rel="stylesheet" href="./css/index.css">
+  <link rel="stylesheet" href="./css/anamnese.css">
+  <style>
+
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER FIXO -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Clínica de Drenagem Linfática — Início">
+        <img class="brand-icon" src="./imgs/logo.png" alt="" width="44" height="44">
+        <span class="brand-text">
+          <span class="brand-title">Clínica de Drenagem Linfática</span>
+          <span class="brand-subtitle">Saúde, beleza e bem-estar</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+        <svg class="icon-open" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+        <svg class="icon-close" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a class="nav-link is-active" href="./index.html" aria-current="page">Início</a></li>
+          <li><a class="nav-link" href="./servico.html">Serviços</a></li>
+          <li><a class="nav-link" href="pacotes.html">Pacotes</a></li>
+          <li><a class="nav-link" href="agendamento.html">Agendamento</a></li>
+          <li><a class="nav-link" href="contato.html">Contato</a></li>
+          <li>
+            <a class="nav-link nav-link-client" href="espaco-cliente.html">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" />
+              </svg>
+              Área do cliente
+            </a>
+          </li>
+          <li class="nav-cta-mobile"><a class="btn btn-primary" href="agendamento.html">Agendar sessão</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn-primary header-cta" href="agendamento.html">Agendar sessão</a>
+    </div>
+  </header>
+  <!-- BOTÃO FLUTUANTE DE WHATSAPP -->
+  <!-- Substitua o número no link pelo WhatsApp real da clínica -->
+  <a class="whatsapp-float" href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer" aria-label="Conversar pelo WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.2A8.5 8.5 0 1 1 20 11.5z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 .8c-1-.4-1.9-1.3-2.3-2.3l.8-1-1-2L9 8.5z"/></svg>
+  </a>
+
+  <main class="main-content">
+    <div class="intro-header">
+      <h1 class="page-title">Anamnese Digital</h1>
+      <p class="page-subtitle">Preencha sua ficha de saúde com calma antes da sua sessão. Campos com <span
+          class="required-mark">*</span> são obrigatórios.</p>
+
+      <!-- Aviso sobre Privacidade -->
+      <div class="privacy-box">
+        <span class="material-symbols-outlined privacy-icon" aria-hidden="true">lock</span>
+        <p class="privacy-text">
+          <strong>Privacidade e sigilo clínico:</strong> Suas informações de saúde são protegidas por criptografia e
+          acessíveis exclusivamente aos profissionais autorizados responsáveis pelo seu atendimento, em conformidade
+          com a LGPD.
+        </p>
+      </div>
+
+
+    </div>
+    </div>
+
+    <form id="anamnesisForm" class="anamnesis-form">
+      <!-- Dados Pessoais -->
+      <section class="form-card">
+        <h2 class="card-title">1. Dados pessoais</h2>
+        <div class="fields-grid-2">
+          <label class="field-label">
+            <span class="field-caption">Nome completo <span class="required-mark">*</span></span>
+            <input type="text" required placeholder="Seu nome completo" class="form-input">
+          </label>
+          <label class="field-label">
+            <span class="field-caption">Data de nascimento <span class="required-mark">*</span></span>
+            <input type="date" required class="form-input tabular-nums">
+          </label>
+          <label class="field-label">
+            <span class="field-caption">CPF <span class="required-mark">*</span></span>
+            <input type="text" required placeholder="000.000.000-00" class="form-input tabular-nums">
+          </label>
+          <label class="field-label">
+            <span class="field-caption">Telefone / WhatsApp <span class="required-mark">*</span></span>
+            <input type="tel" required placeholder="(11) 99999-9999" class="form-input tabular-nums">
+          </label>
+        </div>
+      </section>
+
+      <!-- Histórico de saúde & cirúrgico -->
+      <section class="form-card">
+        <h2 class="card-title">2. Histórico de saúde e cirúrgico</h2>
+        <div class="fields-grid-2">
+          <label class="check-card">
+            <input type="checkbox">
+            <span class="check-text">Hipertensão arterial controlada</span>
+          </label>
+          <label class="check-card">
+            <input type="checkbox">
+            <span class="check-text">Diabetes</span>
+          </label>
+          <label class="check-card">
+            <input type="checkbox">
+            <span class="check-text">Uso contínuo de medicamentos</span>
+          </label>
+          <label class="check-card">
+            <input type="checkbox">
+            <span class="check-text">Histórico de cirurgias recentes</span>
+          </label>
+        </div>
+        <label class="field-label">
+          <span class="field-caption">Detalhes sobre histórico cirúrgico ou uso de medicações</span>
+          <textarea rows="3" placeholder="Informe tipo de cirurgia, data aproximada ou medicamentos em uso..."
+            class="form-textarea"></textarea>
+        </label>
+      </section>
+
+      <!-- Alergias, Gestação & Condições de risco -->
+      <section class="form-card">
+        <h2 class="card-title">3. Alergias, gestação e condições de risco</h2>
+        <div class="questions-stack">
+          <div class="radio-row">
+            <span class="radio-question">Possui alergias a óleos, cremes ou látex? <span
+                class="required-mark">*</span></span>
+            <div class="radio-options">
+              <label class="radio-option"><input type="radio" name="an_alergia" value="sim" required>Sim</label>
+              <label class="radio-option"><input type="radio" name="an_alergia" value="nao" checked>Não</label>
+            </div>
+          </div>
+
+          <div class="radio-row">
+            <span class="radio-question">Está gestante? <span class="required-mark">*</span></span>
+            <div class="radio-options">
+              <label class="radio-option"><input type="radio" name="an_gestante" value="sim" required>Sim</label>
+              <label class="radio-option"><input type="radio" name="an_gestante" value="nao" checked>Não</label>
+            </div>
+          </div>
+
+          <div class="radio-row">
+            <span class="radio-question">Possui trombose ativa, infecção aguda ou febre? <span
+                class="required-mark">*</span></span>
+            <div class="radio-options">
+              <label class="radio-option"><input type="radio" name="an_risco" value="sim" required>Sim</label>
+              <label class="radio-option"><input type="radio" name="an_risco" value="nao" checked>Não</label>
+            </div>
+          </div>
+
+          <label class="field-label">
+            <span class="field-caption">Observações adicionais para o profissional</span>
+            <textarea rows="3" placeholder="Descreva qualquer detalhe relevante para o seu conforto..."
+              class="form-textarea"></textarea>
+          </label>
+        </div>
+      </section>
+
+      <!-- Consentimento LGPD -->
+      <section class="form-card">
+        <h2 class="card-title no-border">4. Consentimento LGPD</h2>
+        <label class="lgpd-consent">
+          <input type="checkbox" required>
+          <span class="lgpd-text">Declaro que as informações fornecidas são verdadeiras e autorizo o armazenamento
+            seguro desta anamnese pela Clínica de Drenagem Linfática para fins exclusivos de atendimento clínico,
+            conforme a Lei Geral de Proteção de Dados (LGPD). <span class="required-mark">*</span></span>
+        </label>
+        <div class="submit-row">
+          <button type="submit" onsubmit="openSuccessModal()" class="btn-primary">Enviar anamnese digital</button>
+        </div>
+      </section>
+    </form>
+
+    <!-- Pop-up de Comfrimação -->
+    <div id="anamnesisSuccess" class="modal-backdrop" role="dialog" aria-modal="true"
+      aria-labelledby="modalSuccessTitle">
+      <div class="modal-dialog">
+        <button type="button" class="modal-close" onclick="closeSuccessModal()" aria-label="Fechar janela">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+        <div class="success-icon-wrap">
+          <span class="material-symbols-outlined" aria-hidden="true">verified_user</span>
+        </div>
+        <h2 id="modalSuccessTitle" class="success-title">Anamnese registrada com segurança</h2>
+        <p class="success-desc">Sua ficha foi salva e já está disponível exclusivamente para o profissional que
+          realizará o seu atendimento.</p>
+        <a href="../painel-cliente/PainelCliente.html" class="btn-primary success-btn">Voltar para Área do Cliente</a>
+      </div>
+    </div>
+  </main>
+  <!--RODAPÉ -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-brand">
+          <h3>Clínica de Drenagem Linfática</h3>
+          <p>Bem-estar, saúde e beleza de forma prática e segura, com atendimento individualizado.</p>
+        </div>
+
+        <nav class="footer-col" aria-label="Navegação do rodapé">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="./index.html">Início</a></li>
+            <!-- <li><a href="./servicos.html">Serviços</a></li> -->
+            <li><a href="pacotes.html">Pacotes</a></li>
+            <li><a href="agendamento.html">Agendamento</a></li>
+            <li><a href="anamnese.html">Anamnese Digital</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-col">
+          <h4>Tratamentos</h4>
+          <ul>
+            <li>Drenagem Corporal</li>
+            <li>Drenagem Facial</li>
+            <li>Drenagem Pós-operatória</li>
+            <li>Acesso Profissional</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contato e Privacidade</h4>
+          <ul>
+            <li>[contato@clinicadedrenagem.com.br]</li>
+            <li>Instagram: [@clinicadedrenagemlinfatica]</li>
+            <li><a href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer">WhatsApp da clínica</a></li>
+            <li class="footer-lgpd">Dados protegidos conforme a LGPD (Lei nº 13.709/2018).</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Clínica de Drenagem Linfática. Todos os direitos reservados.</p>
+        <ul class="footer-legal">
+          <li><a href="politica-de-privacidade.html">Política de Privacidade</a></li>
+          <li><a href="lgpd.html">Informações LGPD</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <!-- JS global (menu mobile e link ativo) + JS exclusivo desta página -->
+  <script src="./js/script.js"></script>
+  <script src="./js/anamnese.js"></script>
+  
+</body>
+
+</html>
