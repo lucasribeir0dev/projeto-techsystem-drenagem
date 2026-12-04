@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Área Profissional — Clínica de Drenagem Linfática</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    /** @type {import('tailwindcss').Config} */
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+    darkMode: 'class',
+    theme: {
+        extend: {
+        colors: {
+            'verde-saude': '#0F766E',
+            'verde-claro': '#A7D7C5',
+            'bege-acolhimento': '#F8F5F0',
+            'rosa-suave': '#F4B6C2',
+            'cinza-equilibrio': '#6B7280',
+            'primary-hover': '#00504A',
+            'primary-soft': '#E8F3F0',
+            'secondary-soft': '#F3FFF8',
+            'tertiary-soft': '#FFECEE',
+            'light-primary': '#0F766E',
+            'light-on-primary': '#FFFFFF',
+            'light-secondary': '#A7D7C5',
+            'light-on-secondary': '#04382B',
+            'light-tertiary': '#F4B6C2',
+            'light-on-tertiary': '#330F19',
+            'light-surface': '#F8F5F0',
+            'light-on-surface': '#1C1C19',
+            'light-surface-card': '#FFFFFF',
+            'light-on-surface-card': '#1C1C19',
+            'light-surface-container-low': '#F3F0EB',
+            'light-surface-container-high': '#E5E2DD',
+            'light-on-surface-variant': '#585F6C',
+            'light-outline': '#C8C6C2',
+            'light-outline-variant': '#E5E2DD',
+            'light-error': '#BA1A1A',
+            'light-on-error': '#FFFFFF',
+            'light-error-container': '#FFDAD6',
+            'light-on-error-container': '#410002',
+        },
+        borderRadius: {
+            'sm': '6px',
+            'DEFAULT': '10px',
+            'md': '12px',
+            'lg': '16px',
+            'xl': '24px',
+            'full': '9999px',
+        },
+        spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+            'section': '48px',
+            'page-margin': '24px',
+        },
+        fontFamily: {
+            'display': ['"Montserrat"', 'sans-serif'],
+            'headline': ['"Montserrat"', 'sans-serif'],
+            'title': ['"Montserrat"', 'sans-serif'],
+            'body': ['"Open Sans"', 'sans-serif'],
+            'label': ['"Open Sans"', 'sans-serif'],
+        },
+        fontSize: {
+            'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+            'headline-sm': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+            'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+            'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+            'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        },
+        transitionDuration: {
+            'state-change': '150ms',
+            'surface-enter': '250ms',
+            'surface-exit': '150ms',
+        },
+        transitionDelay: {
+            'state-change': '0ms',
+            'surface-enter': '0ms',
+            'surface-exit': '0ms',
+        },
+        transitionTimingFunction: {
+            'state-change': 'ease-out',
+            'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+            'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+        },
+        },
+    },
+    };
+    if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&amp;family=Open+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+<style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+<div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Cabeçalho Administrativo -->
+    <header class="sticky top-0 z-30 border-b border-light-outline-variant bg-light-surface-card shadow-sm">
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
+        <!-- Marca + Botão Menu Mobile -->
+        <div class="flex items-center gap-3">
+        <button type="button" id="mobile-sidebar-toggle" aria-label="Abrir menu lateral" class="inline-flex h-10 w-10 items-center justify-center rounded-md border border-light-outline-variant bg-light-surface-card text-light-on-surface hover:bg-primary-soft hover:text-light-primary lg:hidden">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+        </button>
+
+        <a href="#painel" class="flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-verde-saude rounded-md">
+            <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-primary-soft text-light-primary">
+            <svg class="h-6 w-6" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <path d="M16 4C11.5 9.5 8 14.2 8 19a8 8 0 0 0 16 0c0-4.8-3.5-9.5-8-15Z" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M16 11v13M16 17c2.5-1.5 4-3.2 4-5M16 20c-2.5-1.5-4-3.2-4-5" stroke="#A7D7C5" stroke-width="2" stroke-linecap="round"></path>
+            </svg>
+            </div>
+            <div>
+            <p class="font-headline text-title-md text-light-on-surface-card leading-tight" data-design-text-token="title-md">Clínica de Drenagem Linfática</p>
+            <p class="font-body text-body-sm text-cinza-equilibrio" data-design-text-token="body-sm">Área Profissional</p>
+            </div>
+        </a>
+        </div>
+
+        <!-- Identificação do Profissional, Notificações, Perfil e Sair -->
+        <div class="flex items-center gap-2 sm:gap-4">
+        <button type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Notificações clínicas (3 pendentes)" onclick="document.getElementById(&#39;alertas-clinicos&#39;).scrollIntoView({behavior: &#39;smooth&#39;})" class="relative inline-flex h-10 w-10 items-center justify-center rounded-full border border-light-outline-variant bg-light-surface-card text-light-on-surface transition-colors duration-state-change hover:bg-primary-soft hover:text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-verde-saude">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+            <span class="absolute -right-0.5 -top-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-rosa-suave font-label text-label-sm text-light-on-tertiary tabular-nums">3</span>
+        </button>
+
+        <a href="#perfil" class="flex items-center gap-2.5 rounded-full border border-light-outline-variant bg-light-surface px-2.5 py-1.5 transition-colors duration-state-change hover:border-light-primary hover:bg-primary-soft" title="Acessar perfil profissional">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCjNH7j4FL3btJtKpKLs0VwFlyuIYTOd9JKVYqw0UjQ-FCLtlB7VRNC_1Wzk3K2FTegEvIXRlJWzrh6UY8hbQyPGXiNx6OcFn9NrSOVQUVD1uyoVgov9gBaUwz75KGcz-IOXq0xs4TOa39_E_8MdjgAtIw9HBr6XfRsARs3704QeDbwE67rwdR-vQXtU2Y2xzT7carP4-g3tmgN_cADOFB-BQ2rUGwxppH8BA3blRdee5wyNoCh83m_6plZIuM" alt="Dra. Mariana Costa" class="h-8 w-8 rounded-full object-cover">
+            <div class="hidden md:block text-left pr-1">
+            <p class="font-label text-label-sm text-light-on-surface-card leading-tight" data-design-text-token="label-sm">Dra. Mariana Costa</p>
+            <p class="font-body text-body-sm text-cinza-equilibrio leading-tight" data-design-text-token="body-sm">Fisioterapeuta • CREFITO</p>
+            </div>
+        </a>
+
+        <button type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-1.5 rounded-md border border-light-outline-variant bg-light-surface-card px-3 py-2 font-label text-label-sm text-light-on-surface-card transition-colors duration-state-change hover:border-light-primary hover:bg-primary-soft hover:text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-verde-saude">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">logout</span>
+            <span class="hidden sm:inline" data-design-text-token="label-sm">Sair da conta</span>
+        </button>
+        </div>
+    </div>
+    </header>
+
+    <!-- Estrutura Principal: Menu Lateral Discreto + Conteúdo -->
+    <div class="mx-auto flex w-full max-w-7xl flex-1 gap-6 px-4 py-6 sm:px-6 lg:px-8">
+
+    <!-- Menu Lateral Discreto (Desktop) -->
+    <aside id="desktop-sidebar" class="hidden w-60 shrink-0 flex-col gap-6 lg:flex">
+        <nav aria-label="Navegação profissional" class="rounded-lg border border-light-outline-variant bg-light-surface-card p-3 shadow-sm">
+        <ul class="flex flex-col gap-1">
+            <li>
+            <a href="#painel" class="flex items-center gap-3 rounded-md bg-primary-soft px-3.5 py-2.5 font-label text-label-lg text-light-primary">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+                <span data-design-text-token="label-lg">Painel Principal</span>
+            </a>
+            </li>
+            <li>
+            <a href="#agenda" class="flex items-center gap-3 rounded-md px-3.5 py-2.5 font-label text-label-lg text-cinza-equilibrio transition-colors duration-state-change hover:bg-light-surface-container-low hover:text-light-on-surface-card">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_month</span>
+                <span data-design-text-token="label-lg">Agenda</span>
+            </a>
+            </li>
+            <li>
+            <a href="#clientes" class="flex items-center gap-3 rounded-md px-3.5 py-2.5 font-label text-label-lg text-cinza-equilibrio transition-colors duration-state-change hover:bg-light-surface-container-low hover:text-light-on-surface-card">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">groups</span>
+                <span data-design-text-token="label-lg">Clientes</span>
+            </a>
+            </li>
+            <li>
+            <a href="#anamneses" class="flex items-center gap-3 rounded-md px-3.5 py-2.5 font-label text-label-lg text-cinza-equilibrio transition-colors duration-state-change hover:bg-light-surface-container-low hover:text-light-on-surface-card">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">clinical_notes</span>
+                <span data-design-text-token="label-lg">Anamneses</span>
+            </a>
+            </li>
+            <li>
+            <a href="#alertas-clinicos" class="flex items-center justify-between gap-2 rounded-md px-3.5 py-2.5 font-label text-label-lg text-cinza-equilibrio transition-colors duration-state-change hover:bg-light-surface-container-low hover:text-light-on-surface-card">
+                <span class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">health_and_safety</span>
+                <span data-design-text-token="label-lg">Alertas Clínicos</span>
+                </span>
+                <span class="rounded-full bg-tertiary-soft px-2 py-0.5 font-label text-label-sm text-light-on-tertiary tabular-nums">3</span>
+            </a>
+            </li>
+        </ul>
+        </nav>
+
+        <div class="rounded-lg border border-light-outline-variant bg-light-surface-card p-4 shadow-sm">
+        <div class="flex items-center gap-2 text-light-primary mb-2">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">lock</span>
+            <p class="font-label text-label-sm" data-design-text-token="label-sm">Acesso Restrito</p>
+        </div>
+        <p class="font-body text-body-sm text-cinza-equilibrio" data-design-text-token="body-sm">
+            Prontuários e anamneses são visíveis apenas para profissionais autorizados da clínica.
+        </p>
+        </div>
+    </aside>
+
+    <!-- Menu Mobile Drawer -->
+    <div id="mobile-drawer" class="fixed inset-0 z-40 hidden lg:hidden" role="dialog" aria-modal="true" aria-label="Menu profissional">
+        <div id="mobile-drawer-backdrop" class="fixed inset-0 bg-light-on-surface/40"></div>
+        <div class="relative z-10 flex w-72 max-w-full flex-col gap-4 bg-light-surface-card p-5 shadow-xl min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+        <div class="flex items-center justify-between border-b border-light-outline-variant pb-3">
+            <span class="font-headline text-title-md text-light-on-surface-card" data-design-text-token="title-md">Menu Profissional</span>
+            <button type="button" id="mobile-drawer-close" aria-label="Fechar menu" class="inline-flex h-9 w-9 items-center justify-center rounded-md text-cinza-equilibrio hover:bg-primary-soft hover:text-light-primary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+            </button>
+        </div>
+        <nav class="flex flex-col gap-1">
+            <a href="#painel" class="mobile-nav-link flex items-center gap-3 rounded-md bg-primary-soft px-3.5 py-2.5 font-label text-label-lg text-light-primary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>Painel Principal
+            </a>
+            <a href="#agenda" class="mobile-nav-link flex items-center gap-3 rounded-md px-3.5 py-2.5 font-label text-label-lg text-cinza-equilibrio hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_month</span>Agenda
+            </a>
+            <a href="#clientes" class="mobile-nav-link flex items-center gap-3 rounded-md px-3.5 py-2.5 font-label text-label-lg text-cinza-equilibrio hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">groups</span>Clientes
+            </a>
+            <a href="#anamneses" class="mobile-nav-link flex items-center gap-3 rounded-md px-3.5 py-2.5 font-label text-label-lg text-cinza-equilibrio hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">clinical_notes</span>Anamneses
+            </a>
+            <a href="#alertas-clinicos" class="mobile-nav-link flex items-center gap-3 rounded-md px-3.5 py-2.5 font-label text-label-lg text-cinza-equilibrio hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">health_and_safety</span>Alertas Clínicos
+            </a>
+        </nav>
+        </div>
+    </div>
+
+    <!-- Conteúdo Principal -->
+    <main class="flex-1 min-w-0 flex flex-col gap-10">
+
+        <!-- 2.2 Painel Principal + Indicadores -->
+        <section id="painel" aria-labelledby="painel-heading" class="flex flex-col gap-6">
+        <div>
+            <h1 id="painel-heading" class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+            Painel Profissional
+            </h1>
+            <p class="font-body text-body-lg text-light-on-surface-variant mt-1" data-design-text-token="body-lg">
+            Acompanhe seus atendimentos, clientes e a rotina da clínica.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4 items-stretch">
+            <!-- Indicador 1 -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex h-full flex-col justify-between rounded-lg border border-light-outline-variant bg-light-surface-card p-5 shadow-sm">
+        <header class="flex items-start justify-between gap-3">
+        <div>
+        <p class="font-label text-label-sm text-cinza-equilibrio" data-design-text-token="label-sm">Agendamentos de Hoje</p>
+        <p class="font-headline text-headline-lg text-light-on-surface-card tabular-nums mt-1" data-design-text-token="headline-lg">14</p>
+        </div>
+        <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-md bg-primary-soft text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">calendar_today</span>
+        </div>
+        </header>
+        <p class="font-body text-body-sm text-cinza-equilibrio mt-3" data-design-text-token="body-sm">
+        Sessões programadas na agenda do dia.
+        </p>
+        </article>
+
+        <!-- Indicador 2 -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex h-full flex-col justify-between rounded-lg border border-light-outline-variant bg-light-surface-card p-5 shadow-sm">
+        <header class="flex items-start justify-between gap-3">
+        <div>
+        <p class="font-label text-label-sm text-cinza-equilibrio" data-design-text-token="label-sm">Atendimentos Concluídos</p>
+        <p class="font-headline text-headline-lg text-light-on-surface-card tabular-nums mt-1" data-design-text-token="headline-lg">6</p>
+        </div>
+        <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-md bg-secondary-soft text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">check_circle</span>
+        </div>
+        </header>
+        <p class="font-body text-body-sm text-cinza-equilibrio mt-3" data-design-text-token="body-sm">
+        Sessões finalizadas com evolução registrada.
+        </p>
+        </article>
+
+        <!-- Indicador 3 -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex h-full flex-col justify-between rounded-lg border border-light-outline-variant bg-light-surface-card p-5 shadow-sm">
+        <header class="flex items-start justify-between gap-3">
+        <div>
+        <p class="font-label text-label-sm text-cinza-equilibrio" data-design-text-token="label-sm">Próximos Atendimentos</p>
+        <p class="font-headline text-headline-lg text-light-on-surface-card tabular-nums mt-1" data-design-text-token="headline-lg">8</p>
+        </div>
+        <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-md bg-tertiary-soft text-light-on-tertiary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">schedule</span>
+        </div>
+        </header>
+        <p class="font-body text-body-sm text-cinza-equilibrio mt-3" data-design-text-token="body-sm">
+        Horários previstos para o restante do turno.
+        </p>
+        </article>
+
+        <!-- Indicador 4 -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex h-full flex-col justify-between rounded-lg border border-light-outline-variant bg-light-surface-card p-5 shadow-sm">
+        <header class="flex items-start justify-between gap-3">
+        <div>
+        <p class="font-label text-label-sm text-cinza-equilibrio" data-design-text-token="label-sm">Clientes Atendidos</p>
+        <p class="font-headline text-headline-lg text-light-on-surface-card tabular-nums mt-1" data-design-text-token="headline-lg">128</p>
+        </div>
+        <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-md bg-primary-soft text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">diversity_1</span>
+        </div>
+        </header>
+        <p class="font-body text-body-sm text-cinza-equilibrio mt-3" data-design-text-token="body-sm">
+        Pacientes ativos acompanhados neste mês.
+        </p>
+        </article>
+        </div>
+        </section>
+
+        <!-- 2.3 Agenda de Atendimentos -->
+        <section id="agenda" aria-labelledby="agenda-heading" class="flex flex-col gap-4">
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <div>
+        <h2 id="agenda-heading" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+        Agenda de Atendimentos
+        </h2>
+        <p id="agenda-date-label" class="font-body text-body-md text-light-on-surface-variant mt-0.5" data-design-text-token="body-md">
+        Terça-feira, 01 de Dezembro de 2026
+        </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+        <div class="inline-flex items-center rounded-md border border-light-outline-variant bg-light-surface-card p-1 shadow-sm">
+        <button type="button" id="prev-day-btn" aria-label="Dia anterior" class="inline-flex h-8 w-8 items-center justify-center rounded-sm text-light-on-surface-card hover:bg-primary-soft hover:text-light-primary">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_left</span>
+        </button>
+        <button type="button" id="today-btn" class="px-3 py-1 font-label text-label-sm text-light-primary hover:bg-primary-soft rounded-sm">
+        Hoje
+        </button>
+        <button type="button" id="next-day-btn" aria-label="Próximo dia" class="inline-flex h-8 w-8 items-center justify-center rounded-sm text-light-on-surface-card hover:bg-primary-soft hover:text-light-primary">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+        </button>
+        </div>
+
+        <button type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded-md border border-light-primary bg-light-surface-card px-4 py-2 font-label text-label-sm text-light-primary transition-colors duration-state-change hover:bg-primary-soft">
+        <span data-design-text-token="label-sm">Ver Todos os Agendamentos</span>
+        </button>
+        </div>
+        </div>
+
+        <div class="overflow-x-auto rounded-lg border border-light-outline-variant bg-light-surface-card shadow-sm">
+        <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard">
+        <table class="w-full min-w-[700px] text-left border-collapse">
+        <thead class="border-b border-light-outline-variant bg-light-surface-container-low">
+        <tr>
+        <th scope="col" class="px-5 py-3.5 font-label text-label-sm text-cinza-equilibrio">Horário</th>
+        <th scope="col" class="px-5 py-3.5 font-label text-label-sm text-cinza-equilibrio">Cliente</th>
+        <th scope="col" class="px-5 py-3.5 font-label text-label-sm text-cinza-equilibrio">Tipo de Tratamento</th>
+        <th scope="col" class="px-5 py-3.5 font-label text-label-sm text-cinza-equilibrio">Profissional</th>
+                    <th scope="col" class="px-5 py-3.5 font-label text-label-sm text-cinza-equilibrio">Status</th>
+                </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant">
+                <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <td class="px-5 py-4 font-body text-body-md font-semibold text-light-on-surface-card tabular-nums">08:30</td>
+                    <td class="px-5 py-4 font-body text-body-md font-semibold text-light-on-surface-card">Beatriz Almeida</td>
+                    <td class="px-5 py-4 font-body text-body-md text-cinza-equilibrio">Drenagem Linfática Pós-Operatória</td>
+                    <td class="px-5 py-4 font-body text-body-md text-cinza-equilibrio">Dra. Mariana Costa</td>
+                    <td class="px-5 py-4">
+                    <span class="inline-flex items-center gap-1 rounded-full bg-light-secondary px-3 py-1 font-label text-label-sm text-light-on-secondary">
+                        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">task_alt</span>
+                        Concluído
+                    </span>
+                    </td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <td class="px-5 py-4 font-body text-body-md font-semibold text-light-on-surface-card tabular-nums">10:00</td>
+                    <td class="px-5 py-4 font-body text-body-md font-semibold text-light-on-surface-card">Camila Ferreira</td>
+                    <td class="px-5 py-4 font-body text-body-md text-cinza-equilibrio">Drenagem Linfática Manual Corporal</td>
+                    <td class="px-5 py-4 font-body text-body-md text-cinza-equilibrio">Dra. Mariana Costa</td>
+                    <td class="px-5 py-4">
+                    <span class="inline-flex items-center gap-1 rounded-full bg-primary-soft px-3 py-1 font-label text-label-sm text-light-primary">
+                        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">event_available</span>
+                        Confirmado
+                    </span>
+                    </td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <td class="px-5 py-4 font-body text-body-md font-semibold text-light-on-surface-card tabular-nums">11:30</td>
+                    <td class="px-5 py-4 font-body text-body-md font-semibold text-light-on-surface-card">Larissa Nogueira</td>
+                    <td class="px-5 py-4 font-body text-body-md text-cinza-equilibrio">Drenagem para Gestantes</td>
+                    <td class="px-5 py-4 font-body text-body-md text-cinza-equilibrio">Dra. Helena Ribeiro</td>
+                    <td class="px-5 py-4">
+                    <span class="inline-flex items-center gap-1 rounded-full bg-tertiary-soft px-3 py-1 font-label text-label-sm text-light-on-tertiary">
+                        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">hourglass_top</span>
+                        Aguardando
+                    </span>
+                    </td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <td class="px-5 py-4 font-body text-body-md font-semibold text-light-on-surface-card tabular-nums">14:00</td>
+                    <td class="px-5 py-4 font-body text-body-md font-semibold text-light-on-surface-card">Patrícia Vasconcelos</td>
+                    <td class="px-5 py-4 font-body text-body-md text-cinza-equilibrio">Drenagem Facial Revitalizante</td>
+                    <td class="px-5 py-4 font-body text-body-md text-cinza-equilibrio">Dra. Mariana Costa</td>
+                    <td class="px-5 py-4">
+                    <span class="inline-flex items-center gap-1 rounded-full bg-primary-soft px-3 py-1 font-label text-label-sm text-light-primary">
+                        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">event_available</span>
+                        Confirmado
+                    </span>
+                    </td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <td class="px-5 py-4 font-body text-body-md font-semibold text-light-on-surface-card tabular-nums">15:30</td>
+                    <td class="px-5 py-4 font-body text-body-md font-semibold text-light-on-surface-card">Juliana Mendes</td>
+                    <td class="px-5 py-4 font-body text-body-md text-cinza-equilibrio">Drenagem Linfática Pós-Operatória</td>
+                    <td class="px-5 py-4 font-body text-body-md text-cinza-equilibrio">Dra. Helena Ribeiro</td>
+                    <td class="px-5 py-4">
+                    <span class="inline-flex items-center gap-1 rounded-full bg-tertiary-soft px-3 py-1 font-label text-label-sm text-light-on-tertiary">
+                        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">hourglass_top</span>
+                        Aguardando
+                    </span>
+                    </td>
+                </tr>
+                </tbody>
+            </table>
+            </div>
+        </div>
+        </section>
+
+        <!-- 2.4 Área de Clientes -->
+        <section id="clientes" aria-labelledby="clientes-heading" class="flex flex-col gap-4">
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+            <h2 id="clientes-heading" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                Clientes
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-0.5" data-design-text-token="body-md">
+                Consulte o cadastro geral e acesse informações clínicas restritas ao selecionar um cliente.
+            </p>
+            </div>
+
+            <div class="w-full sm:w-80">
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1">
+                <span class="sr-only">Buscar cliente pelo nome</span>
+                <div class="relative flex items-center">
+                <span aria-hidden="true" class="material-symbols-outlined pointer-events-none absolute left-3.5 text-[20px] text-cinza-equilibrio">search</span>
+                <input id="client-search-input" type="search" placeholder="Buscar cliente pelo nome" class="w-full rounded-md border border-light-outline-variant bg-light-surface-card py-2.5 pl-10 pr-4 font-body text-body-md text-light-on-surface-card placeholder:text-cinza-equilibrio focus:border-light-primary focus:outline-none focus:ring-2 focus:ring-verde-claro">
+                </div>
+            </label>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 gap-6 xl:grid-cols-12 items-start">
+            <!-- Tabela de Clientes (sem dados médicos sensíveis) -->
+            <div class="xl:col-span-7 overflow-x-auto rounded-lg border border-light-outline-variant bg-light-surface-card shadow-sm">
+            <table class="w-full min-w-[600px] text-left border-collapse">
+                <thead class="border-b border-light-outline-variant bg-light-surface-container-low">
+                <tr>
+                    <th scope="col" class="px-4 py-3.5 font-label text-label-sm text-cinza-equilibrio">Nome do cliente</th>
+                    <th scope="col" class="px-4 py-3.5 font-label text-label-sm text-cinza-equilibrio">Contato</th>
+                    <th scope="col" class="px-4 py-3.5 font-label text-label-sm text-cinza-equilibrio">Último / Próximo</th>
+                    <th scope="col" class="px-4 py-3.5 font-label text-label-sm text-cinza-equilibrio">Tratamento</th>
+                    <th scope="col" class="px-4 py-3.5 font-label text-label-sm text-cinza-equilibrio">Status</th>
+                    <th scope="col" class="px-4 py-3.5 text-right font-label text-label-sm text-cinza-equilibrio">Ação</th>
+                </tr>
+                </thead>
+                <tbody id="clients-table-body" class="divide-y divide-light-outline-variant">
+                <tr class="client-row bg-secondary-soft/50 hover:bg-light-surface-container-low transition-colors duration-state-change" data-name="Camila Ferreira">
+                    <td class="px-4 py-4 font-body text-body-md font-semibold text-light-on-surface-card">Camila Ferreira</td>
+                    <td class="px-4 py-4 font-body text-body-sm text-cinza-equilibrio tabular-nums">(11) 99812-3401</td>
+                    <td class="px-4 py-4 font-body text-body-sm text-cinza-equilibrio tabular-nums">
+                    <div>Últ: 24/11/2026</div>
+                    <div class="text-light-primary font-semibold">Próx: 01/12/2026</div>
+                    </td>
+                    <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-card">Drenagem Corporal</td>
+                    <td class="px-4 py-4">
+                    <span class="inline-flex rounded-full bg-light-secondary px-2.5 py-0.5 font-label text-label-sm text-light-on-secondary">Ativo</span>
+                    </td>
+                    <td class="px-4 py-4 text-right">
+                    <button type="button" onclick="selectClient(&#39;camila&#39;)" class="inline-flex items-center gap-1 rounded-md border border-light-primary bg-light-surface-card px-3 py-1.5 font-label text-label-sm text-light-primary hover:bg-primary-soft">
+                        Visualizar Cliente
+                    </button>
+                    </td>
+                </tr>
+                <tr class="client-row hover:bg-light-surface-container-low transition-colors duration-state-change" data-name="Juliana Mendes">
+                    <td class="px-4 py-4 font-body text-body-md font-semibold text-light-on-surface-card">Juliana Mendes</td>
+                    <td class="px-4 py-4 font-body text-body-sm text-cinza-equilibrio tabular-nums">(11) 99455-8820</td>
+                    <td class="px-4 py-4 font-body text-body-sm text-cinza-equilibrio tabular-nums">
+                    <div>Últ: 28/11/2026</div>
+                    <div class="text-light-primary font-semibold">Próx: 01/12/2026</div>
+                    </td>
+                    <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-card">Pós-Operatório</td>
+                    <td class="px-4 py-4">
+                    <span class="inline-flex rounded-full bg-primary-soft px-2.5 py-0.5 font-label text-label-sm text-light-primary">Em acompanhamento</span>
+                    </td>
+                    <td class="px-4 py-4 text-right">
+                    <button type="button" onclick="selectClient(&#39;juliana&#39;)" class="inline-flex items-center gap-1 rounded-md border border-light-primary bg-light-surface-card px-3 py-1.5 font-label text-label-sm text-light-primary hover:bg-primary-soft">
+                        Visualizar Cliente
+                    </button>
+                    </td>
+                </tr>
+                <tr class="client-row hover:bg-light-surface-container-low transition-colors duration-state-change" data-name="Larissa Nogueira">
+                    <td class="px-4 py-4 font-body text-body-md font-semibold text-light-on-surface-card">Larissa Nogueira</td>
+                    <td class="px-4 py-4 font-body text-body-sm text-cinza-equilibrio tabular-nums">(11) 98741-1093</td>
+                    <td class="px-4 py-4 font-body text-body-sm text-cinza-equilibrio tabular-nums">
+                    <div>Últ: 25/11/2026</div>
+                    <div class="text-light-primary font-semibold">Próx: 01/12/2026</div>
+                    </td>
+                    <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-card">Gestantes</td>
+                    <td class="px-4 py-4">
+                    <span class="inline-flex rounded-full bg-light-secondary px-2.5 py-0.5 font-label text-label-sm text-light-on-secondary">Ativo</span>
+                    </td>
+                    <td class="px-4 py-4 text-right">
+                    <button type="button" onclick="selectClient(&#39;larissa&#39;)" class="inline-flex items-center gap-1 rounded-md border border-light-primary bg-light-surface-card px-3 py-1.5 font-label text-label-sm text-light-primary hover:bg-primary-soft">
+                        Visualizar Cliente
+                    </button>
+                    </td>
+                </tr>
+                <tr class="client-row hover:bg-light-surface-container-low transition-colors duration-state-change" data-name="Patrícia Vasconcelos">
+                    <td class="px-4 py-4 font-body text-body-md font-semibold text-light-on-surface-card">Patrícia Vasconcelos</td>
+                    <td class="px-4 py-4 font-body text-body-sm text-cinza-equilibrio tabular-nums">(11) 99104-6621</td>
+                    <td class="px-4 py-4 font-body text-body-sm text-cinza-equilibrio tabular-nums">
+                    <div>Últ: 19/11/2026</div>
+                    <div class="text-light-primary font-semibold">Próx: 01/12/2026</div>
+                    </td>
+                    <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-card">Drenagem Facial</td>
+                    <td class="px-4 py-4">
+                    <span class="inline-flex rounded-full bg-light-secondary px-2.5 py-0.5 font-label text-label-sm text-light-on-secondary">Ativo</span>
+                    </td>
+                    <td class="px-4 py-4 text-right">
+                    <button type="button" onclick="selectClient(&#39;patricia&#39;)" class="inline-flex items-center gap-1 rounded-md border border-light-primary bg-light-surface-card px-3 py-1.5 font-label text-label-sm text-light-primary hover:bg-primary-soft">
+                        Visualizar Cliente
+                    </button>
+                    </td>
+                </tr>
+                </tbody>
+            </table>
+            </div>
+
+            <!-- Área de Detalhes do Cliente Selecionado (Acesso Restrito) -->
+            <aside id="client-detail-panel" aria-label="Detalhes do cliente selecionado" class="xl:col-span-5 rounded-lg border border-light-outline-variant bg-light-surface-card p-6 shadow-sm">
+            <div class="flex items-start justify-between gap-3 border-b border-light-outline-variant pb-4">
+                <div>
+                <div class="inline-flex items-center gap-1.5 rounded-full bg-primary-soft px-2.5 py-0.5 font-label text-label-sm text-light-primary mb-2">
+                    <span class="material-symbols-outlined text-[14px]" aria-hidden="true">verified_user</span>
+                    <span>Prontuário Restrito</span>
+                </div>
+                <h3 id="detail-client-name" class="font-headline text-headline-sm text-light-on-surface-card">Camila Ferreira</h3>
+                <p id="detail-client-meta" class="font-body text-body-sm text-cinza-equilibrio">34 anos • Cliente desde Mar/2026</p>
+                </div>
+                <span id="detail-client-status" class="rounded-full bg-light-secondary px-3 py-1 font-label text-label-sm text-light-on-secondary">Ativo</span>
+            </div>
+
+            <div class="mt-5 flex flex-col gap-5">
+                <!-- Dados Cadastrais -->
+                <div>
+                <h4 class="font-headline text-label-lg text-light-on-surface-card mb-2">Dados Cadastrais</h4>
+                <dl class="grid grid-cols-1 sm:grid-cols-2 gap-2 rounded-md bg-light-surface p-3.5 font-body text-body-sm">
+                    <div>
+                    <dt class="text-cinza-equilibrio">Telefone</dt>
+                    <dd id="detail-phone" class="font-semibold text-light-on-surface-card tabular-nums">(11) 99812-3401</dd>
+                    </div>
+                    <div>
+                    <dt class="text-cinza-equilibrio">E-mail</dt>
+                    <dd id="detail-email" class="font-semibold text-light-on-surface-card">camila.ferreira@email.com</dd>
+                    </div>
+                </dl>
+                </div>
+
+                <!-- Pacotes Contratados & Tratamentos -->
+                <div>
+                <h4 class="font-headline text-label-lg text-light-on-surface-card mb-2">Pacotes Contratados e Tratamentos</h4>
+                <div class="rounded-md border border-light-outline-variant p-3.5">
+                    <p id="detail-package" class="font-label text-label-lg text-light-primary">Pacote Bem-Estar — 10 Sessões</p>
+                    <p id="detail-treatments" class="font-body text-body-sm text-cinza-equilibrio mt-1">
+                    Drenagem Linfática Manual Corporal • 6 sessões realizadas, 4 restantes.
+                    </p>
+                </div>
+                </div>
+
+                <!-- Histórico de Atendimentos -->
+                <div>
+                <h4 class="font-headline text-label-lg text-light-on-surface-card mb-2">Histórico de Atendimentos</h4>
+                <ul id="detail-history" class="flex flex-col gap-2 font-body text-body-sm text-light-on-surface-card">
+                    <li class="flex items-center justify-between rounded-md bg-light-surface px-3 py-2">
+                    <span>24/11/2026 — Drenagem Corporal</span>
+                    <span class="text-cinza-equilibrio">Dra. Mariana</span>
+                    </li>
+                    <li class="flex items-center justify-between rounded-md bg-light-surface px-3 py-2">
+                    <span>17/11/2026 — Drenagem Corporal</span>
+                    <span class="text-cinza-equilibrio">Dra. Mariana</span>
+                    </li>
+                </ul>
+                </div>
+
+                <!-- Anamnese e Informações de Saúde (Restrito) -->
+                <div class="rounded-md border border-rosa-suave bg-tertiary-soft/60 p-4">
+                <div class="flex items-center gap-2 text-light-on-tertiary mb-1.5">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">lock</span>
+                    <h4 class="font-headline text-label-lg">Anamnese e Informações de Saúde</h4>
+                </div>
+                <p id="detail-anamnesis" class="font-body text-body-sm text-light-on-tertiary">
+                    Avaliação aprovada em 10/03/2026. Sem contraindicações vasculares. Leve sensibilidade em membros inferiores relatada na última sessão.
+                </p>
+                </div>
+
+                <!-- Observações Profissionais -->
+                <div>
+                <h4 class="font-headline text-label-lg text-light-on-surface-card mb-1.5">Observações Profissionais</h4>
+                <p id="detail-notes" class="font-body text-body-sm text-cinza-equilibrio rounded-md bg-light-surface p-3.5">
+                    Boa resposta à drenagem manual suave. Manter foco em redução de retenção hídrica em tornozelos e panturrilhas.
+                </p>
+                </div>
+            </div>
+            </aside>
+        </div>
+        </section>
+
+        <!-- 2.5 Anamneses dos Clientes e Alertas Clínicos -->
+        <section id="anamneses" aria-labelledby="anamneses-heading" class="grid grid-cols-1 gap-6 lg:grid-cols-12 items-start pb-8">
+        <!-- Anamneses dos Clientes -->
+        <div class="lg:col-span-7 flex flex-col gap-4">
+            <h2 id="anamneses-heading" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+            Anamneses dos Clientes
+            </h2>
+            <div class="overflow-x-auto rounded-lg border border-light-outline-variant bg-light-surface-card shadow-sm">
+            <table class="w-full min-w-[540px] text-left border-collapse">
+                <thead class="border-b border-light-outline-variant bg-light-surface-container-low">
+                <tr>
+                    <th scope="col" class="px-4 py-3 font-label text-label-sm text-cinza-equilibrio">Cliente</th>
+                    <th scope="col" class="px-4 py-3 font-label text-label-sm text-cinza-equilibrio">Status da anamnese</th>
+                    <th scope="col" class="px-4 py-3 font-label text-label-sm text-cinza-equilibrio">Preenchimento</th>
+                    <th scope="col" class="px-4 py-3 font-label text-label-sm text-cinza-equilibrio">Avaliação</th>
+                    <th scope="col" class="px-4 py-3 text-right font-label text-label-sm text-cinza-equilibrio">Ação</th>
+                </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant">
+                <tr class="hover:bg-light-surface-container-low">
+                    <td class="px-4 py-3.5 font-body text-body-md font-semibold text-light-on-surface-card">Juliana Mendes</td>
+                    <td class="px-4 py-3.5">
+                    <span class="rounded-full bg-tertiary-soft px-2.5 py-0.5 font-label text-label-sm text-light-on-tertiary">Pendente</span>
+                    </td>
+                    <td class="px-4 py-3.5 font-body text-body-sm text-cinza-equilibrio tabular-nums">30/11/2026</td>
+                    <td class="px-4 py-3.5 font-body text-body-sm text-light-on-surface-card">Aguardando revisão</td>
+                    <td class="px-4 py-3.5 text-right">
+                    <button type="button" onclick="selectClient(&#39;juliana&#39;)" class="rounded-md bg-light-primary px-3 py-1.5 font-label text-label-sm text-light-on-primary hover:bg-primary-hover">
+                        Visualizar Anamnese
+                    </button>
+                    </td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low">
+                    <td class="px-4 py-3.5 font-body text-body-md font-semibold text-light-on-surface-card">Larissa Nogueira</td>
+                    <td class="px-4 py-3.5">
+                    <span class="rounded-full bg-tertiary-soft px-2.5 py-0.5 font-label text-label-sm text-light-on-tertiary">Atenção</span>
+                    </td>
+                    <td class="px-4 py-3.5 font-body text-body-sm text-cinza-equilibrio tabular-nums">29/11/2026</td>
+                    <td class="px-4 py-3.5 font-body text-body-sm text-light-on-surface-card">Liberação obstétrica</td>
+                    <td class="px-4 py-3.5 text-right">
+                    <button type="button" onclick="selectClient(&#39;larissa&#39;)" class="rounded-md bg-light-primary px-3 py-1.5 font-label text-label-sm text-light-on-primary hover:bg-primary-hover">
+                        Visualizar Anamnese
+                    </button>
+                    </td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low">
+                    <td class="px-4 py-3.5 font-body text-body-md font-semibold text-light-on-surface-card">Camila Ferreira</td>
+                    <td class="px-4 py-3.5">
+                    <span class="rounded-full bg-light-secondary px-2.5 py-0.5 font-label text-label-sm text-light-on-secondary">Atualizada</span>
+                    </td>
+                    <td class="px-4 py-3.5 font-body text-body-sm text-cinza-equilibrio tabular-nums">10/03/2026</td>
+                    <td class="px-4 py-3.5 font-body text-body-sm text-light-on-surface-card">Liberada</td>
+                    <td class="px-4 py-3.5 text-right">
+                    <button type="button" onclick="selectClient(&#39;camila&#39;)" class="rounded-md border border-light-primary bg-light-surface-card px-3 py-1.5 font-label text-label-sm text-light-primary hover:bg-primary-soft">
+                        Visualizar Anamnese
+                    </button>
+                    </td>
+                </tr>
+                </tbody>
+            </table>
+            </div>
+        </div>
+
+        <!-- Alertas Clínicos -->
+        <div id="alertas-clinicos" class="lg:col-span-5 flex flex-col gap-4">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+            Alertas Clínicos
+            </h2>
+            <div class="flex flex-col gap-3">
+            <article class="rounded-lg border border-rosa-suave bg-light-surface-card p-4 shadow-sm">
+                <div class="flex items-start gap-3">
+                <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-tertiary-soft text-light-on-tertiary">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">assignment_late</span>
+                </div>
+                <div>
+                    <h3 class="font-headline text-label-lg text-light-on-surface-card">Anamnese pendente de avaliação</h3>
+                    <p class="font-body text-body-sm text-cinza-equilibrio mt-0.5">
+                    Juliana Mendes preencheu o questionário pós-operatório antes da sessão das 15:30.
+                    </p>
+                </div>
+                </div>
+            </article>
+
+            <article class="rounded-lg border border-rosa-suave bg-light-surface-card p-4 shadow-sm">
+                <div class="flex items-start gap-3">
+                <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-tertiary-soft text-light-on-tertiary">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">medical_information</span>
+                </div>
+                <div>
+                    <h3 class="font-headline text-label-lg text-light-on-surface-card">Necessidade de liberação médica</h3>
+                    <p class="font-body text-body-sm text-cinza-equilibrio mt-0.5">
+                    Larissa Nogueira (gestante, 14 semanas) precisa confirmar atestado obstétrico anexado.
+                    </p>
+                </div>
+                </div>
+            </article>
+
+            <article class="rounded-lg border border-light-outline-variant bg-light-surface-card p-4 shadow-sm">
+                <div class="flex items-start gap-3">
+                <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-primary-soft text-light-primary">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">fact_check</span>
+                </div>
+                <div>
+                    <h3 class="font-headline text-label-lg text-light-on-surface-card">Questionário com atenção profissional</h3>
+                    <p class="font-body text-body-sm text-cinza-equilibrio mt-0.5">
+                    Patrícia Vasconcelos informou uso recente de medicação anti-hipertensiva para conferência.
+                    </p>
+                </div>
+                </div>
+            </article>
+            </div>
+        </div>
+        </section>
+
+    </main>
+    </div>
+</div>
+
+<script>
+    const mobileToggle = document.getElementById('mobile-sidebar-toggle');
+    const mobileDrawer = document.getElementById('mobile-drawer');
+    const mobileClose = document.getElementById('mobile-drawer-close');
+    const mobileBackdrop = document.getElementById('mobile-drawer-backdrop');
+
+    function toggleDrawer(show) {
+    mobileDrawer.classList.toggle('hidden', !show);
+    }
+
+    mobileToggle.addEventListener('click', () => toggleDrawer(true));
+    mobileClose.addEventListener('click', () => toggleDrawer(false));
+    mobileBackdrop.addEventListener('click', () => toggleDrawer(false));
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+    link.addEventListener('click', () => toggleDrawer(false));
+    });
+
+    // Navegação simples entre dias na Agenda
+    const dates = [
+    'Segunda-feira, 30 de Novembro de 2026',
+    'Terça-feira, 01 de Dezembro de 2026',
+    'Quarta-feira, 02 de Dezembro de 2026'
+    ];
+    let dateIndex = 1;
+    const dateLabel = document.getElementById('agenda-date-label');
+    document.getElementById('prev-day-btn').addEventListener('click', () => {
+    dateIndex = (dateIndex - 1 + dates.length) % dates.length;
+    dateLabel.textContent = dates[dateIndex];
+    });
+    document.getElementById('next-day-btn').addEventListener('click', () => {
+    dateIndex = (dateIndex + 1) % dates.length;
+    dateLabel.textContent = dates[dateIndex];
+    });
+    document.getElementById('today-btn').addEventListener('click', () => {
+    dateIndex = 1;
+    dateLabel.textContent = dates[dateIndex];
+    });
+
+    // Busca de clientes pelo nome
+    const searchInput = document.getElementById('client-search-input');
+    searchInput.addEventListener('input', (e) => {
+    const term = e.target.value.toLowerCase().trim();
+    document.querySelectorAll('.client-row').forEach(row => {
+        const name = row.dataset.name.toLowerCase();
+        row.classList.toggle('hidden', term !== '' && !name.includes(term));
+    });
+    });
+
+    // Seleção de cliente para visualização de detalhes
+    const clientsData = {
+    camila: {
+        name: 'Camila Ferreira',
+        meta: '34 anos • Cliente desde Mar/2026',
+        status: 'Ativo',
+        phone: '(11) 99812-3401',
+        email: 'camila.ferreira@email.com',
+        pkg: 'Pacote Bem-Estar — 10 Sessões',
+        treatments: 'Drenagem Linfática Manual Corporal • 6 sessões realizadas, 4 restantes.',
+        history: [
+        ['24/11/2026 — Drenagem Corporal', 'Dra. Mariana'],
+        ['17/11/2026 — Drenagem Corporal', 'Dra. Mariana']
+        ],
+        anamnesis: 'Avaliação aprovada em 10/03/2026. Sem contraindicações vasculares. Leve sensibilidade em membros inferiores relatada na última sessão.',
+        notes: 'Boa resposta à drenagem manual suave. Manter foco em redução de retenção hídrica em tornozelos e panturrilhas.'
+    },
+    juliana: {
+        name: 'Juliana Mendes',
+        meta: '41 anos • Cliente desde Nov/2026',
+        status: 'Em acompanhamento',
+        phone: '(11) 99455-8820',
+        email: 'juliana.mendes@email.com',
+        pkg: 'Protocolo Pós-Operatório — 12 Sessões',
+        treatments: 'Drenagem Linfática Pós-Operatória • 3 sessões realizadas, 9 restantes.',
+        history: [
+        ['28/11/2026 — Pós-Operatório', 'Dra. Helena'],
+        ['25/11/2026 — Pós-Operatório', 'Dra. Helena']
+        ],
+        anamnesis: 'Anamnese preenchida em 30/11/2026. Pendente de validação final antes da sessão de hoje.',
+        notes: 'Acompanhamento com manobras suaves respeitando área cirúrgica e evolução de edema.'
+    },
+    larissa: {
+        name: 'Larissa Nogueira',
+        meta: '29 anos • Cliente desde Out/2026',
+        status: 'Ativo',
+        phone: '(11) 98741-1093',
+        email: 'larissa.nogueira@email.com',
+        pkg: 'Cuidado Gestante — 8 Sessões',
+        treatments: 'Drenagem para Gestantes • 4 sessões realizadas, 4 restantes.',
+        history: [
+        ['25/11/2026 — Drenagem Gestante', 'Dra. Helena'],
+        ['18/11/2026 — Drenagem Gestante', 'Dra. Helena']
+        ],
+        anamnesis: 'Gestante de 14 semanas. Conferir anexo de liberação médica obstétrica atualizado.',
+        notes: 'Posicionamento lateral confortável com apoio lombar. Excelente alívio de desconforto em pernas.'
+    },
+    patricia: {
+        name: 'Patrícia Vasconcelos',
+        meta: '46 anos • Cliente desde Ago/2026',
+        status: 'Ativo',
+        phone: '(11) 99104-6621',
+        email: 'patricia.vasc@email.com',
+        pkg: 'Revitalização Facial — 6 Sessões',
+        treatments: 'Drenagem Facial Revitalizante • 2 sessões realizadas, 4 restantes.',
+        history: [
+        ['19/11/2026 — Drenagem Facial', 'Dra. Mariana'],
+        ['12/11/2026 — Drenagem Facial', 'Dra. Mariana']
+        ],
+        anamnesis: 'Informou uso de anti-hipertensivo. Pressão arterial estável conforme relato médico.',
+        notes: 'Aferir conforto térmico e pressão antes do início da sessão.'
+    }
+    };
+
+    function selectClient(key) {
+    const c = clientsData[key];
+    if (!c) return;
+    document.getElementById('detail-client-name').textContent = c.name;
+    document.getElementById('detail-client-meta').textContent = c.meta;
+    document.getElementById('detail-client-status').textContent = c.status;
+    document.getElementById('detail-phone').textContent = c.phone;
+    document.getElementById('detail-email').textContent = c.email;
+    document.getElementById('detail-package').textContent = c.pkg;
+    document.getElementById('detail-treatments').textContent = c.treatments;
+    document.getElementById('detail-anamnesis').textContent = c.anamnesis;
+    document.getElementById('detail-notes').textContent = c.notes;
+
+    const historyList = document.getElementById('detail-history');
+    historyList.innerHTML = c.history.map(([item, prof]) => `
+        <li class="flex items-center justify-between rounded-md bg-light-surface px-3 py-2">
+        <span>${item}</span>
+        <span class="text-cinza-equilibrio">${prof}</span>
+        </li>
+    `).join('');
+
+    if (window.innerWidth < 1280) {
+        document.getElementById('client-detail-panel').scrollIntoView({ behavior: 'smooth' });
+    }
+    }
+</script>
+</body>
+</html>
+
+
+</head>
