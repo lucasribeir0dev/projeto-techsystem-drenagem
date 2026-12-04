@@ -1,0 +1,305 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel do Cliente — Clínica de Drenagem Linfática</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+    /** @type {import('tailwindcss').Config} */
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+    darkMode: 'class',
+    theme: {
+        extend: {
+        colors: {
+            'primary': '#0F766E',
+            'on-primary': '#FFFFFF',
+            'primary-hover': '#00504A',
+            'primary-container': '#E8F3F0',
+            'on-primary-container': '#003733',
+            'secondary': '#A7D7C5',
+            'on-secondary': '#131D1C',
+            'secondary-soft': '#CAFBE8',
+            'on-secondary-soft': '#002118',
+            'soft-pink': '#F4B6C2',
+            'on-soft-pink': '#330F19',
+            'surface': '#F8F5F0',
+            'on-surface': '#243431',
+            'on-surface-variant': '#56615F',
+            'secondary-text': '#66736F',
+            'neutral-gray': '#6B7280',
+            'surface-container-lowest': '#FFFFFF',
+            'on-surface-container-lowest': '#243431',
+            'surface-container-low': '#F3F0EB',
+            'on-surface-container-low': '#243431',
+            'surface-container': '#FFFFFF',
+            'on-surface-container': '#243431',
+            'surface-container-high': '#E8F3F0',
+            'on-surface-container-high': '#243431',
+            'outline': '#6B7280',
+            'outline-variant': '#E5EAE7',
+            'success': '#21865B',
+            'on-success': '#FFFFFF',
+            'success-container': '#CAFBE8',
+            'on-success-container': '#002118',
+            'warning': '#D99A35',
+            'on-warning': '#1C1C19',
+            'warning-container': '#FEF3C7',
+            'on-warning-container': '#31302D',
+            'error': '#C94C4C',
+            'on-error': '#FFFFFF',
+            'error-container': '#FFEDEA',
+            'on-error-container': '#410002',
+        },
+        borderRadius: {
+            'sm': '6px',
+            'DEFAULT': '10px',
+            'md': '12px',
+            'lg': '16px',
+            'xl': '24px',
+            'full': '9999px',
+        },
+        spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+            'section': '64px',
+            'page-margin': '24px',
+        },
+        fontFamily: {
+            'display': ['"Montserrat"', 'sans-serif'],
+            'headline': ['"Montserrat"', 'sans-serif'],
+            'title': ['"Montserrat"', 'sans-serif'],
+            'body': ['"Open Sans"', 'sans-serif'],
+            'label': ['"Open Sans"', 'sans-serif'],
+        },
+        fontSize: {
+            'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+            'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+            'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+            'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+            'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+            'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+            'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+            'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+            'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+            'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+            'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        },
+        transitionDuration: {
+            'state-change': '150ms',
+            'surface-enter': '280ms',
+            'surface-exit': '180ms',
+        },
+        transitionDelay: {
+            'state-change': '0ms',
+            'surface-enter': '0ms',
+            'surface-exit': '0ms',
+        },
+        transitionTimingFunction: {
+            'state-change': 'ease-out',
+            'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+            'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+        },
+        },
+    },
+    };
+    if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&amp;family=Open+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+    <style>
+        .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+        @media (prefers-reduced-motion: reduce) {
+          *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+        }
+    </style>
+    </head>
+    
+    <body class="bg-surface text-on-surface font-body antialiased">
+    <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+        <!-- Barra lateral esquerda -->
+        <aside class="lg:w-64 bg-surface-container border-b lg:border-b-0 lg:border-r border-outline-variant flex flex-col justify-between shrink-0">
+        <div>
+            <div class="h-20 px-6 flex items-center justify-between border-b border-outline-variant">
+            <a href="../inicio/Inicio.html" class="flex items-center gap-2.5">
+            <svg width="32" height="32" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <circle cx="20" cy="20" r="19" class="stroke-secondary fill-primary-container" stroke-width="1.5"></circle>
+            <path d="M22 10C22 11.6569 20.6569 13 19 13C17.3431 13 16 11.6569 16 10C16 8.34315 17.3431 7 19 7C20.6569 7 22 8.34315 22 10Z" class="fill-primary"></path>
+            <path d="M14 29C14 22.5 16.5 16.5 21 14.5C23.5 13.4 26 14 27 15.5C23.5 16.5 21 20.5 21 27C21 28.5 21.5 30 22.5 31" class="stroke-primary" stroke-width="2" stroke-linecap="round"></path>
+            </svg>
+                <span class="font-headline text-title-md text-on-surface">Espaço Cliente</span>
+            </a>
+            <button id="sideToggle" type="button" aria-label="Menu" class="lg:hidden p-2 rounded-DEFAULT border border-outline-variant">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+            </button>
+            </div>
+            <nav id="sideNav" aria-label="Menu do cliente" class="hidden lg:flex flex-col gap-1 p-4">
+            <a href="#visao-geral" class="flex items-center gap-3 px-3.5 py-2.5 rounded-DEFAULT bg-primary-container text-primary font-label text-label-md">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span>
+                <span>Visão geral</span>
+            </a>
+            <a href="../agendamento/Agendamento.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-lg text-on-surface-variant" aria-hidden="true">event</span>
+                <span>Meus agendamentos</span>
+            </a>
+            <a href="#historico" class="flex items-center gap-3 px-3.5 py-2.5 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-lg text-on-surface-variant" aria-hidden="true">history</span>
+                <span>Histórico de sessões</span>
+            </a>
+            <a href="../pacotes/PacotesPagamentos.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-lg text-on-surface-variant" aria-hidden="true">inventory_2</span>
+                <span>Meus pacotes</span>
+            </a>
+            <a href="../anamnese/AnamneseDigital.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-md">
+                <span class="material-symbols-outlined text-title-lg text-on-surface-variant" aria-hidden="true">assignment</span>
+                <span>Minha anamnese</span>
+            </a>
+            <a href="#perfil" class="flex items-center gap-3 px-3.5 py-2.5 rounded-DEFAULT text-on-surface hover:bg-surface font-label text-label-md">
+                <span class="material-symbols-outlined text-title-lg text-on-surface-variant" aria-hidden="true">person</span>
+                <span>Meu perfil</span>
+            </a>
+            </nav>
+        </div>
+    
+        <div class="hidden lg:block p-4 border-t border-outline-variant">
+            <a href="../inicio/Inicio.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded-DEFAULT text-on-surface-variant hover:bg-surface hover:text-error font-label text-label-md">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">logout</span>
+            <span>Sair</span>
+            </a>
+        </div>
+        </aside>
+        <!-- Conteúdo principal -->
+        <main class="flex-1 p-6 sm:p-8 lg:p-10 max-w-6xl w-full mx-auto flex flex-col gap-8">
+        <!-- Bem-Vindo -->
+        <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+            <h1 class="font-headline text-headline-md text-on-surface">Olá! Seja bem-vinda ao seu espaço de cuidado.</h1>
+            <p class="font-body text-body-md text-on-surface-variant">Acompanhe suas sessões, pacotes e ficha de saúde em um só lugar.</p>
+            </div>
+            <a href="../agendamento/Agendamento.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 min-h-11 px-5 py-2.5 rounded-DEFAULT bg-primary text-on-primary hover:bg-primary-hover font-label text-label-lg self-start sm:self-auto">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calendar_month</span>
+            <span data-design-text-token="label-lg">Novo agendamento</span>
+            </a>
+        </header>
+    
+            <!-- Cartões de Resumo -->
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container rounded-lg border border-outline-variant p-5 flex flex-col gap-2">
+            <span class="font-label text-label-md text-on-surface-variant">Próxima sessão</span>
+            <p class="font-headline text-title-lg text-primary tabular-nums">02/12 • 14:00</p>
+            <span class="font-body text-body-sm text-on-surface-variant">Drenagem Corporal</span>
+            </article>
+    
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container rounded-lg border border-outline-variant p-5 flex flex-col gap-2">
+            <span class="font-label text-label-md text-on-surface-variant">Sessões disponíveis</span>
+            <p class="font-headline text-headline-md text-on-surface tabular-nums">7</p>
+            <span class="font-body text-body-sm text-on-surface-variant">Restantes no pacote</span>
+            </article>
+    
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container rounded-lg border border-outline-variant p-5 flex flex-col gap-2">
+            <span class="font-label text-label-md text-on-surface-variant">Pacote atual</span>
+            <p class="font-headline text-title-lg text-on-surface">10 sessões</p>
+            <span class="font-body text-body-sm text-on-surface-variant">3 já realizadas</span>
+            </article>
+    
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container rounded-lg border border-outline-variant p-5 flex flex-col gap-2">
+            <span class="font-label text-label-md text-on-surface-variant">Validade do pacote</span>
+            <p class="font-headline text-title-lg text-on-surface tabular-nums">15/02/2027</p>
+            <span class="font-body text-body-sm text-on-surface-variant">Prazo de 90 dias</span>
+            </article>
+        </section>
+        <!-- Cartão de Próxima Consulta em Destaque -->
+        <section class="bg-surface-container rounded-xl border border-outline-variant p-6 sm:p-7 flex flex-col md:flex-row md:items-center justify-between gap-6 shadow-sm">
+            <div class="flex flex-col gap-2">
+            <div class="flex items-center gap-3">
+                <h2 class="font-headline text-title-lg text-on-surface">Próxima sessão agendada</h2>
+                <span id="nextStatusBadge" class="inline-flex items-center px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Confirmada</span>
+            </div>
+            <p class="font-body text-body-md text-on-surface"><strong>Drenagem Corporal</strong> — <span class="tabular-nums">02/12/2026 às 14:00</span></p>
+            <p class="font-body text-body-sm text-on-surface-variant">Profissional: Dra. Camila Mendes • Unidade Principal</p>
+            </div>
+    
+            <div class="flex flex-wrap items-center gap-3">
+            <a href="../agendamento/Agendamento.html" class="inline-flex items-center justify-center min-h-11 px-4 py-2 rounded-DEFAULT border border-primary text-primary hover:bg-primary-container font-label text-label-md">Reagendar</a>
+            <button type="button" onclick="openCancelModal()" class="inline-flex items-center justify-center min-h-11 px-4 py-2 rounded-DEFAULT bg-error-container text-on-error-container hover:bg-error hover:text-on-error transition-colors duration-state-change font-label text-label-md">Cancelar sessão</button>
+            </div>
+        </section>
+        <!-- Tabela de histórico de agendamentos recentes -->
+        <section id="historico" class="flex flex-col gap-4">
+            <h2 class="font-headline text-title-lg text-on-surface">Histórico recente de sessões</h2>
+            <div class="w-full overflow-x-auto bg-surface-container rounded-lg border border-outline-variant">
+            <table class="w-full text-left border-collapse">
+                <thead class="bg-surface-container-low border-b border-outline-variant">
+                <tr>
+                    <th scope="col" class="px-5 py-3.5 font-label text-label-md text-on-surface-variant">Data</th>
+                    <th scope="col" class="px-5 py-3.5 font-label text-label-md text-on-surface-variant">Serviço</th>
+                    <th scope="col" class="px-5 py-3.5 font-label text-label-md text-on-surface-variant">Profissional</th>
+                    <th scope="col" class="px-5 py-3.5 font-label text-label-md text-on-surface-variant">Status</th>
+                </tr>
+                </thead>
+                <tbody class="divide-y divide-outline-variant">
+                <tr class="hover:bg-surface-container-low">
+                    <td class="px-5 py-4 font-body text-body-md tabular-nums">18/11/2026</td>
+                    <td class="px-5 py-4 font-body text-body-md">Drenagem Corporal</td>
+                    <td class="px-5 py-4 font-body text-body-md text-on-surface-variant">Dra. Camila Mendes</td>
+                    <td class="px-5 py-4"><span class="inline-flex px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Realizada</span></td>
+                </tr>
+                <tr class="hover:bg-surface-container-low">
+                    <td class="px-5 py-4 font-body text-body-md tabular-nums">11/11/2026</td>
+                    <td class="px-5 py-4 font-body text-body-md">Drenagem Corporal</td>
+                    <td class="px-5 py-4 font-body text-body-md text-on-surface-variant">Dra. Camila Mendes</td>
+                    <td class="px-5 py-4"><span class="inline-flex px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Realizada</span></td>
+                </tr>
+                <tr class="hover:bg-surface-container-low">
+                    <td class="px-5 py-4 font-body text-body-md tabular-nums">04/11/2026</td>
+                    <td class="px-5 py-4 font-body text-body-md">Drenagem Facial</td>
+                    <td class="px-5 py-4 font-body text-body-md text-on-surface-variant">Dra. Juliana Costa</td>
+                    <td class="px-5 py-4"><span class="inline-flex px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Realizada</span></td>
+                </tr>
+                </tbody>
+            </table>
+            </div>
+        </section>
+        </main>
+    </div>
+    
+    <!-- Diálogo de confirmação antes do cancelamento -->
+    <div id="cancelModal" class="hidden fixed inset-0 z-50 bg-on-surface/40 items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="cancelTitle">
+        <div class="bg-surface-container rounded-xl border border-outline-variant p-6 max-w-md w-full flex flex-col gap-4 shadow-lg">
+        <h3 id="cancelTitle" class="font-headline text-title-lg text-on-surface">Confirmar cancelamento</h3>
+        <p class="font-body text-body-md text-on-surface-variant">Deseja realmente cancelar sua sessão de <strong>02/12/2026 às 14:00</strong>? Seu crédito permanecerá disponível no pacote.</p>
+        <div class="flex justify-end gap-3 pt-2">
+            <button type="button" onclick="closeCancelModal()" class="min-h-11 px-4 py-2 rounded-DEFAULT border border-outline-variant font-label text-label-md">Manter sessão</button>
+            <button type="button" onclick="confirmCancel()" class="min-h-11 px-4 py-2 rounded-DEFAULT bg-error text-on-error font-label text-label-md">Sim, cancelar</button>
+        </div>
+        </div>
+    </div>
+    
+    
+        <script>
+        document.getElementById('sideToggle').addEventListener('click', () => {
+        document.getElementById('sideNav').classList.toggle('hidden');
+        document.getElementById('sideNav').classList.toggle('flex');
+        });
+        function openCancelModal() {
+        const m = document.getElementById('cancelModal');
+        m.classList.remove('hidden');
+        m.classList.add('flex');
+        }
+        function closeCancelModal() {
+        const m = document.getElementById('cancelModal');
+        m.classList.add('hidden');
+        m.classList.remove('flex');
+        }
+        function confirmCancel() {
+        const badge = document.getElementById('nextStatusBadge');
+        badge.textContent = 'Cancelada';
+        badge.className = 'inline-flex items-center px-3 py-1 rounded-full bg-error-container text-on-error-container font-label text-label-sm';
+        closeCancelModal();
+        }
+    </script>
+    </body></html>

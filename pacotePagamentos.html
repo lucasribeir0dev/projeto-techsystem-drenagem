@@ -1,0 +1,310 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pacotes e Pagamentos — Clínica de Drenagem Linfática</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+      <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+    darkMode: 'class',
+    theme: {
+        extend: {
+        colors: {
+            'primary': '#0F766E',
+            'on-primary': '#FFFFFF',
+            'primary-hover': '#00504A',
+            'primary-container': '#E8F3F0',
+            'on-primary-container': '#003733',
+            'secondary': '#A7D7C5',
+            'on-secondary': '#131D1C',
+            'secondary-soft': '#CAFBE8',
+            'on-secondary-soft': '#002118',
+            'soft-pink': '#F4B6C2',
+            'on-soft-pink': '#330F19',
+            'surface': '#F8F5F0',
+            'on-surface': '#243431',
+            'on-surface-variant': '#56615F',
+            'secondary-text': '#66736F',
+            'neutral-gray': '#6B7280',
+            'surface-container-lowest': '#FFFFFF',
+            'on-surface-container-lowest': '#243431',
+            'surface-container-low': '#F3F0EB',
+            'on-surface-container-low': '#243431',
+            'surface-container': '#FFFFFF',
+            'on-surface-container': '#243431',
+            'surface-container-high': '#E8F3F0',
+            'on-surface-container-high': '#243431',
+            'outline': '#6B7280',
+            'outline-variant': '#E5EAE7',
+            'success': '#21865B',
+            'on-success': '#FFFFFF',
+            'success-container': '#CAFBE8',
+            'on-success-container': '#002118',
+            'warning': '#D99A35',
+            'on-warning': '#1C1C19',
+            'warning-container': '#FEF3C7',
+            'on-warning-container': '#31302D',
+            'error': '#C94C4C',
+            'on-error': '#FFFFFF',
+            'error-container': '#FFEDEA',
+            'on-error-container': '#410002',
+        },
+        borderRadius: {
+            'sm': '6px',
+            'DEFAULT': '10px',
+            'md': '12px',
+            'lg': '16px',
+            'xl': '24px',
+            'full': '9999px',
+        },
+        spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+            'section': '64px',
+            'page-margin': '24px',
+        },
+        fontFamily: {
+            'display': ['"Montserrat"', 'sans-serif'],
+            'headline': ['"Montserrat"', 'sans-serif'],
+            'title': ['"Montserrat"', 'sans-serif'],
+            'body': ['"Open Sans"', 'sans-serif'],
+            'label': ['"Open Sans"', 'sans-serif'],
+        },
+        fontSize: {
+            'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+            'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+            'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+            'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+            'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+            'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+            'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+            'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+            'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+            'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+            'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        },
+        transitionDuration: {
+            'state-change': '150ms',
+            'surface-enter': '280ms',
+            'surface-exit': '180ms',
+        },
+        transitionDelay: {
+            'state-change': '0ms',
+            'surface-enter': '0ms',
+            'surface-exit': '0ms',
+        },
+        transitionTimingFunction: {
+            'state-change': 'ease-out',
+            'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+            'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+        },
+        },
+    },
+    };
+    if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&amp;family=Open+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+    <style>
+        .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+        @media (prefers-reduced-motion: reduce) {
+          *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+        }
+    </style>
+    </head>
+    <body class="bg-surface text-on-surface font-body antialiased">
+    <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    
+        <!-- Cabeçalho -->
+        <header class="sticky top-0 z-40 bg-surface-container border-b border-outline-variant">
+        <div class="max-w-6xl mx-auto px-gutter-lg h-20 flex items-center justify-between gap-gutter-md">
+            <a href="../inicio/Inicio.html" class="flex items-center gap-3">
+            <svg width="38" height="38" viewBox="0 0 40 40" fill="none" aria-hidden="true" class="shrink-0">
+                <circle cx="20" cy="20" r="19" class="stroke-secondary fill-primary-container" stroke-width="1.5"></circle>
+                <path d="M22 10C22 11.6569 20.6569 13 19 13C17.3431 13 16 11.6569 16 10C16 8.34315 17.3431 7 19 7C20.6569 7 22 8.34315 22 10Z" class="fill-primary"></path>
+                <path d="M14 29C14 22.5 16.5 16.5 21 14.5C23.5 13.4 26 14 27 15.5C23.5 16.5 21 20.5 21 27C21 28.5 21.5 30 22.5 31" class="stroke-primary" stroke-width="2" stroke-linecap="round"></path>
+                <path d="M13 24C16.5 23 19.5 24.5 21 27.5C17.5 28 14.5 26.8 13 24Z" class="fill-secondary"></path>
+            </svg>
+            <span class="font-headline text-title-md text-on-surface">Clínica de Drenagem Linfática</span>
+            </a>
+            <nav aria-label="Navegação principal" class="hidden lg:flex items-center gap-7">
+            <a href="../inicio/Inicio.html" class="font-label text-label-lg text-on-surface hover:text-primary">Início</a>
+            <a href="../servicos/Servicos.html" class="font-label text-label-lg text-on-surface hover:text-primary">Serviços</a>
+            <a href="../pacotes/PacotesPagamentos.html" class="font-label text-label-lg text-primary border-b-2 border-primary py-1">Pacotes</a>
+            <a href="../agendamento/Agendamento.html" class="font-label text-label-lg text-on-surface hover:text-primary">Agendamento</a>
+            <a href="../inicio/Inicio.html#contato" class="font-label text-label-lg text-on-surface hover:text-primary">Contato</a>
+            </nav>
+            <a href="../painel-cliente/PainelCliente.html" class="inline-flex items-center gap-1.5 min-h-11 px-4 py-2 rounded-DEFAULT text-primary hover:bg-primary-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+            <span class="hidden sm:inline">Área do cliente</span>
+            </a>
+        </div>
+        </header>
+        <main class="flex-1 max-w-6xl w-full mx-auto px-gutter-lg py-12 lg:py-16 flex flex-col gap-14">
+        <!-- Intro -->
+        <div class="text-center max-w-2xl mx-auto">
+            <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface mb-3">Pacotes e Pagamentos</h1>
+            <p class="font-body text-body-lg text-on-surface-variant">Escolha o formato ideal para sua rotina de cuidados e finalize sua compra com segurança.</p>
+        </div>
+    
+        <!-- 3 Cartões de Preços -->
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <!-- Sessão Avulsa -->
+            <article class="bg-surface-container rounded-xl border border-outline-variant p-7 flex flex-col justify-between gap-6">
+            <div class="flex flex-col gap-3">
+                <h2 class="font-title text-title-lg text-on-surface">Sessão avulsa</h2>
+                <p class="font-headline text-headline-lg text-on-surface tabular-nums">R$ 160,00</p>
+                <ul class="flex flex-col gap-2.5 pt-3 font-body text-body-sm text-on-surface-variant">
+                <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span>1 sessão de drenagem linfática</li>
+                <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span>Atendimento profissional dedicado</li>
+                <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span>Agendamento online</li>
+                </ul>
+            </div>
+            <button type="button" onclick="selectPackage(&#39;Sessão avulsa&#39;, &#39;R$ 160,00&#39;, &#39;1 sessão&#39;)" class="w-full min-h-11 px-5 py-2.5 rounded-DEFAULT border border-primary text-primary hover:bg-primary-container transition-colors duration-state-change font-label text-label-lg">Escolher sessão</button>
+            </article>
+    
+            <!-- 5 Sessões -->
+            <article class="bg-surface-container rounded-xl border border-outline-variant p-7 flex flex-col justify-between gap-6">
+            <div class="flex flex-col gap-3">
+                <h2 class="font-title text-title-lg text-on-surface">Pacote de 5 sessões</h2>
+                <p class="font-headline text-headline-lg text-on-surface tabular-nums">R$ 750,00</p>
+                <ul class="flex flex-col gap-2.5 pt-3 font-body text-body-sm text-on-surface-variant">
+                <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span>5 sessões de drenagem linfática</li>
+                <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span>Validade de 90 dias</li>
+                <li class="flex flex-col gap-2.5"></li>
+                <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span>Melhor valor que sessões avulsas</li>
+                </ul>
+            </div>
+            <button type="button" onclick="selectPackage(&#39;Pacote de 5 sessões&#39;, &#39;R$ 750,00&#39;, &#39;5 sessões • validade 90 dias&#39;)" class="w-full min-h-11 px-5 py-2.5 rounded-DEFAULT border border-primary text-primary hover:bg-primary-container transition-colors duration-state-change font-label text-label-lg">Comprar pacote</button>
+            </article>
+    
+            <!-- 10 Sessões -->
+            <article class="bg-surface-container rounded-xl border-2 border-primary p-7 flex flex-col justify-between gap-6 shadow-sm">
+            <div class="flex flex-col gap-3">
+                <div class="flex flex-col items-start gap-2">
+                <span class="px-3 py-1 rounded-full bg-soft-pink text-on-soft-pink font-label text-label-sm">Melhor valor</span>
+                <h2 class="font-title text-title-lg text-on-surface">Pacote de 10 sessões</h2>
+                </div>
+                <p class="font-headline text-headline-lg text-primary tabular-nums">R$ 1.400,00</p>
+                <ul class="flex flex-col gap-2.5 pt-3 font-body text-body-sm text-on-surface-variant">
+                <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span>10 sessões de drenagem linfática</li>
+                <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span>Validade de 90 dias</li>
+                <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span>Opção de melhor custo-benefício</li>
+                </ul>
+            </div>
+            <button type="button" onclick="selectPackage(&#39;Pacote de 10 sessões&#39;, &#39;R$ 1.400,00&#39;, &#39;10 sessões • validade 90 dias&#39;)" class="w-full min-h-11 px-5 py-2.5 rounded-DEFAULT bg-primary text-on-primary hover:bg-primary-hover transition-colors duration-state-change font-label text-label-lg">Comprar pacote</button>
+            </article>
+        </section>
+        <!-- 
+    Seção de finalização de compra -->
+        <section id="checkoutSection" class="bg-surface-container rounded-xl border border-outline-variant p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-10">
+            <div class="lg:col-span-7 flex flex-col gap-6">
+            <h2 class="font-headline text-headline-md text-on-surface">Finalizar compra</h2>
+    
+            <form id="checkoutForm" class="flex flex-col gap-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <label class="flex flex-col gap-1.5">
+                    <span class="font-label text-label-md text-on-surface">Nome completo</span>
+                    <input type="text" required value="Mariana Oliveira" class="w-full min-h-11 px-4 py-2.5 rounded-DEFAULT bg-surface-container border border-outline-variant text-body-md focus:border-primary">
+            </label>
+            <label class="flex flex-col gap-1.5">
+                    <span class="font-label text-label-md text-on-surface">E-mail</span>
+                    <input type="email" required value="mariana.oliveira@exemplo.com.br" class="w-full min-h-11 px-4 py-2.5 rounded-DEFAULT bg-surface-container border border-outline-variant text-body-md focus:border-primary">
+            </label>
+            </div>
+    
+            <div class="flex flex-col gap-3 pt-2">
+                <span class="font-label text-label-md text-on-surface">Forma de pagamento</span>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <label class="flex items-center gap-3 p-4 rounded-DEFAULT border-2 border-primary bg-primary-container cursor-pointer">
+                    <input type="radio" name="method" value="pix" checked onchange="toggleMethod(&#39;pix&#39;)" class="text-primary focus:ring-primary">
+                    <span class="material-symbols-outlined text-primary" aria-hidden="true">qr_code_2</span>
+                    <span class="font-label text-label-md text-on-primary-container">Pix (aprovação imediata)</span>
+                    </label>
+                    <label class="flex items-center gap-3 p-4 rounded-DEFAULT border border-outline-variant bg-surface-container cursor-pointer">
+                    <input type="radio" name="method" value="card" onchange="toggleMethod(&#39;card&#39;)" class="text-primary focus:ring-primary">
+                    <span class="material-symbols-outlined text-on-surface-variant" aria-hidden="true">credit_card</span>
+                    <span class="font-label text-label-md text-on-surface">Cartão de crédito</span>
+                    </label>
+            </div>
+            </div>
+    
+            <div id="cardFields" class="hidden grid-cols-1 sm:grid-cols-2 gap-4 p-4 rounded-DEFAULT bg-surface border border-outline-variant">
+            <label class="sm:col-span-2 flex flex-col gap-1.5">
+                    <span class="font-label text-label-md text-on-surface">Número do cartão</span>
+                    <input type="text" placeholder="0000 0000 0000 0000" class="w-full min-h-11 px-4 py-2.5 rounded-DEFAULT bg-surface-container border border-outline-variant text-body-md tabular-nums">
+            </label>
+            <label class="flex flex-col gap-1.5">
+                    <span class="font-label text-label-md text-on-surface">Validade</span>
+                    <input type="text" placeholder="MM/AA" class="w-full min-h-11 px-4 py-2.5 rounded-DEFAULT bg-surface-container border border-outline-variant text-body-md tabular-nums">
+            </label>
+            <label class="flex flex-col gap-1.5">
+                    <span class="font-label text-label-md text-on-surface">CVV</span>
+                    <input type="text" placeholder="000" class="w-full min-h-11 px-4 py-2.5 rounded-DEFAULT bg-surface-container border border-outline-variant text-body-md tabular-nums">
+            </label>
+            </div>
+    
+                <button type="submit" class="w-full min-h-11 px-6 py-3 rounded-DEFAULT bg-primary text-on-primary hover:bg-primary-hover font-label text-label-lg transition-colors duration-state-change">Confirmar compra</button>
+                <p id="checkoutSuccess" class="hidden p-4 rounded-DEFAULT bg-success-container text-on-success-container font-body text-body-sm">Compra registrada com sucesso! Suas sessões já estão disponíveis no Painel do Cliente.</p>
+            </form>
+            </div>
+    
+            <!-- Resumo do pedido -->
+            <aside class="lg:col-span-5 bg-surface rounded-lg border border-outline-variant p-6 flex flex-col justify-between gap-6">
+            <div class="flex flex-col gap-4">
+                <h3 class="font-title text-title-lg text-on-surface border-b border-outline-variant pb-3">Resumo do pedido</h3>
+            <div class="flex items-start justify-between gap-2">
+            <div>
+                    <p id="orderPkgName" class="font-title text-title-md text-on-surface">Pacote de 10 sessões</p>
+                    <p id="orderPkgDetail" class="font-body text-body-sm text-on-surface-variant">10 sessões • validade 90 dias</p>
+            </div>
+            <span id="orderPkgPrice" class="font-headline text-title-md text-on-surface tabular-nums">R$ 1.400,00</span>
+            </div>
+            </div>
+    
+            <div class="border-t border-outline-variant pt-4 flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+            <span class="font-label text-label-lg text-on-surface">Total</span>
+            <span id="orderTotal" class="font-headline text-headline-md text-primary tabular-nums">R$ 1.400,00</span>
+            </div>
+            <p class="font-body text-label-sm text-on-surface-variant flex items-center gap-1.5 pt-2">
+            <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">verified_user</span>
+            <span>Ambiente seguro • Pagamento protegido</span>
+            </p>
+            </div>
+            </aside>
+        </section>
+        </main>
+        <!-- Botão flutuante do WhatsApp -->
+        <a href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer" aria-label="Falar pelo WhatsApp" class="fixed bottom-6 right-6 z-50 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-primary text-on-primary shadow-md hover:bg-primary-hover">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+        <span class="font-label text-label-md hidden sm:inline">WhatsApp</span>
+        </a>
+    </div>
+    
+    <script>
+        function selectPackage(name, price, detail) {
+        document.getElementById('orderPkgName').textContent = name;
+        document.getElementById('orderPkgDetail').textContent = detail;
+        document.getElementById('orderPkgPrice').textContent = price;
+        document.getElementById('orderTotal').textContent = price;
+        document.getElementById('checkoutSection').scrollIntoView({ behavior: 'smooth' });
+        }
+        function toggleMethod(type) {
+        const cardFields = document.getElementById('cardFields');
+        cardFields.classList.toggle('hidden', type !== 'card');
+        cardFields.classList.toggle('grid', type === 'card');
+        }
+        document.getElementById('checkoutForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        document.getElementById('checkoutSuccess').classList.remove('hidden');
+        });
+    </script>
+    
+    
+    </body></html>
